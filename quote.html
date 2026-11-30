@@ -485,6 +485,8 @@ const ZERO_RATE = [
 const zeroRule = m => ZERO_RATE.find(z => z.re.test(m[1]) && (!z.my || z.my === m[2]))
   || (rateInfo(m).zero === '24' ? { zero: {24:65} } : null);
 const zeroText = z => Object.entries(z.zero).map(([mo,dp]) => `${mo}개월 ${dp}%↑`).join(' · ');
+/* 무이자 최소 선수금 금액 — 견적서처럼 만원 단위로 적은 금액(예: 74% = 4,975만원)도 조건 충족으로 인정 */
+const zeroNeedAmt = (final, need) => Math.floor(final * need / 100 / 10000) * 10000;
 
 /* ▼ 개월수·선수금에 따른 금리 변동폭 (11월 MBF 특별 금리표, 선수금 10/20/30/40/50/65%)
    차종 기준금리(60개월·30%)에 이 표의 차이만큼 더하거나 빼서 계산 */
@@ -553,10 +555,10 @@ function fillSelect(){
   if ([...sel.options].some(o => o.value === keep)) sel.value = keep;
 }
 
-function autoRate(m, dp){
+function autoRate(m, dp, zeroOn){
   const months = +document.querySelector('#months .on').dataset.m;
   const z = zeroRule(m);
-  if (z && z.zero[months] && dp >= z.zero[months]) return 0;
+  if (zeroOn) return 0;
   /* 기준점: 36개월 이하 & 36개월 특별금리가 있으면 36/30%, 아니면 차종 기준금리 60/30% */
   let r;
   if (z && z.apr36 && months <= 36) r = z.apr36 + (tableRate(months, dp) - tableRate(36, 30));
@@ -624,20 +626,22 @@ function calc(){
   let dueAmt = 0;
   if (MODE === 'fin'){
     const months = +document.querySelector('#months .on').dataset.m;
+    const z = zeroRule(m);
+    const zNeed = z && z.zero[months];
     let down;
     if (dpManual) {
       down = Math.min(dpManual, final);
       $('dp').value = Math.round(down / final * 100);
     } else {
       down = Math.round(final * +$('dp').value / 100 / 10000) * 10000;
+      /* 무이자 기준% 이상을 고르면 만원 반올림으로 기준 아래(73.99%)로 내려가지 않게 올림 */
+      if (zNeed && +$('dp').value >= zNeed) down = Math.max(down, Math.min(final, Math.ceil(final * zNeed / 100 / 10000) * 10000));
     }
     const dpExact = final ? down / final * 100 : 0;
-    const dpCheck = dpManual ? dpExact : +$('dp').value;   // 무이자·금리 판단용 (슬라이더는 선택값 그대로)
+    const dpCheck = dpManual ? dpExact : +$('dp').value;   // 금리 판단용 (슬라이더는 선택값 그대로)
     const dp = Math.round(dpExact * 100) / 100;
-    const z = zeroRule(m);
-    const zNeed = z && z.zero[months];
-    const zeroOn = zNeed && dpCheck >= zNeed;
-    if (!rateTouched) $('rate').value = autoRate(m, dpCheck);
+    const zeroOn = !!zNeed && down > 0 && down >= zeroNeedAmt(final, zNeed);
+    if (!rateTouched) $('rate').value = autoRate(m, dpCheck, zeroOn);
     const rate = +$('rate').value;
     const loan = final - down;
     const r = rate / 100 / 12;
