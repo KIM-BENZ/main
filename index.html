@@ -925,6 +925,14 @@
     .hub-card:hover .hub-card-btn { background-color: #00adef; border-color: #00adef; color: #ffffff; }
 
     /* 바로가기 타일 */
+    .lease-banner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 0 0 0.8rem; padding: 1.1rem 1.3rem; border-radius: 14px; border: 1px solid var(--accent-blue); background: linear-gradient(135deg, rgba(0,173,239,.16), rgba(0,173,239,.04)); color: inherit; text-decoration: none; transition: transform .2s; }
+    .lease-banner:hover { transform: translateY(-2px); }
+    .lease-banner .lb-text { word-break: keep-all; display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; }
+    .lease-banner small { font-size: 0.75rem; color: var(--accent-blue); font-weight: 700; }
+    .lease-banner b { font-size: 1.05rem; }
+    .lease-banner em { font-style: normal; font-size: 0.82rem; opacity: .7; }
+    .lease-banner .lb-go { flex: none; background: var(--accent-blue); color: #fff; font-weight: 800; font-size: 0.9rem; padding: 0.6rem 1rem; border-radius: 10px; white-space: nowrap; }
+    @media (max-width: 520px) { .lease-banner { padding: 0.95rem 1rem; } .lease-banner em { display: none; } .lease-banner .lb-go { padding: 0.5rem 0.75rem; font-size: 0.82rem; } }
     .quick-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem; margin-bottom: 2.5rem; }
     .quick-tile {
       display: flex; align-items: center; gap: 0.9rem;
@@ -1162,6 +1170,12 @@
       </a>
 
     </div>
+
+    <!-- 고잔가 리스 배너 -->
+    <a href="lease.html" class="lease-banner">
+      <span class="lb-text"><small>12월 특별 · KB·하나캐피탈</small><b>고잔가 리스 예상 월 납입금</b><em>차종·기간만 고르면 월 납입금과 만기 매입보장가를 바로 확인</em></span>
+      <span class="lb-go">계산하기 →</span>
+    </a>
 
     <!-- 바로가기 (슬림 타일) -->
     <div class="quick-grid">
