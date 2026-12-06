@@ -42,8 +42,8 @@ html{scroll-padding-top:70px;scroll-behavior:smooth}
 <style>
 .top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:12px;padding:10px max(5vw,16px);max-width:none}
-.brand{font-weight:800;text-decoration:none;font-size:15px}.brand span{color:var(--sub);font-weight:500;margin-left:6px}
-.top .btn{margin-left:auto;min-height:40px;padding:0 14px;font-size:14px}
+.brand{font-weight:800;text-decoration:none;font-size:15px;white-space:nowrap}@media(max-width:480px){.brand span{display:none}}.brand span{color:var(--sub);font-weight:500;margin-left:6px}
+.top .btn{margin-left:auto;min-height:40px;padding:0 14px;font-size:14px;white-space:nowrap}
 .top .wrap{padding-right:76px}@media(max-width:650px){.top .wrap{padding-right:58px}}
 .jump{display:flex;gap:6px;overflow-x:auto;padding:0 max(5vw,16px) 10px;scrollbar-width:none}
 .jump a{flex:none;font-size:14px;text-decoration:none;padding:6px 12px;border-radius:99px;background:var(--soft);color:var(--sub)}
@@ -163,7 +163,7 @@ select{min-height:48px;font:inherit;font-size:16px;padding:0 12px;border-radius:
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
 .tabs button{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
 .tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.tbl{border:1px solid var(--line);border-radius:16px;background:var(--bg)}
+.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;border:1px solid var(--line);border-radius:16px;background:var(--bg)}
 table{width:100%;border-collapse:collapse;font-size:15px}
 th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
 thead th{font-size:13px;color:var(--sub);font-weight:600;background:var(--soft)}
