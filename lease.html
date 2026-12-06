@@ -132,7 +132,7 @@ select{min-height:48px;font:inherit;font-size:16px;padding:0 12px;border-radius:
   <div class="wrap">
     <h2>예상 월 납입금 계산기</h2>
     <p class="lead">차종과 조건을 고르면 예상 월 납입금과 3년·4년·5년 뒤 매입보장가(잔존가치)를 바로 보여드립니다.</p>
-    <span class="basis">2026년 12월 1일 KB캐피탈 조건 기준 안내용 견적 · ‘예상’ 7개 트림은 12월 5일 변경 반영 예상치, GLE 350·GLS 450은 동급 차종 기준 예상치</span>
+    <span class="basis">2026년 12월 1일 KB캐피탈 조건 기준 안내용 견적 · ‘12/5 변경’ 표시 7개 트림은 12월 5일 변경 조건 반영, GLE 350·GLS 450은 동급 차종 기준 예상치</span>
     <div class="calc">
       <form class="card f" id="form">
         <label>차종<select id="car"></select></label>
@@ -304,7 +304,7 @@ td.low{color:var(--pt-ink);font-weight:800}
   </div>
 </section>
 <footer class="band" style="padding-block:24px">
-  <p class="small wrap" style="margin:0 auto">본 페이지는 2026년 12월 벤츠코리아 고잔가 운용리스 프로그램 안내용입니다. 월 납입금은 12월 1일 KB캐피탈 조건 기준 안내용 견적이며(일부 트림은 12월 5일 변경 반영 예상치), 실제 리스 조건·대상 차종·잔존가치·금리는 금융사 심사와 재고 상황에 따라 달라질 수 있습니다. 정확한 조건은 견적서로 확인해 주세요.</p>
+  <p class="small wrap" style="margin:0 auto">본 페이지는 2026년 12월 벤츠코리아 고잔가 운용리스 프로그램 안내용입니다. 월 납입금은 12월 1일 KB캐피탈 조건 기준 안내용 견적이며(일부 트림은 12월 5일 변경 조건 반영), 실제 리스 조건·대상 차종·잔존가치·금리는 금융사 심사와 재고 상황에 따라 달라질 수 있습니다. 정확한 조건은 견적서로 확인해 주세요.</p>
 </footer>
 
 <script>
@@ -322,7 +322,7 @@ const yr=c=>`MY${String(c.y).slice(2)}`;
 const $=id=>document.getElementById(id);
 const car=$('car');
 const grp={sedan:'세단',suv:'SUV',amg:'AMG · Maybach'};
-car.innerHTML=Object.entries(grp).map(([g,l])=>`<optgroup label="${l}">${C.map((c,i)=>c.g===g?`<option value="${i}">${c.n} · ${yr(c)}${c.e===1?' · 예상':''}</option>`:'').join('')}</optgroup>`).join('');
+car.innerHTML=Object.entries(grp).map(([g,l])=>`<optgroup label="${l}">${C.map((c,i)=>c.g===g?`<option value="${i}">${c.n} · ${yr(c)}${c.e===1?' · 12/5 변경':''}</option>`:'').join('')}</optgroup>`).join('');
 const S={c:5,t:0,k:0,d:0,p:0};
 try{const s=JSON.parse(localStorage.getItem('rv-calc')||'null');if(s&&C[s.c])Object.assign(S,s)}catch(e){}
 const segs=[...document.querySelectorAll('.seg')];
@@ -342,7 +342,7 @@ function upd(){
  if(ask(c)){res.innerHTML=`<span class="est" style="background:var(--pt);color:#fff">12월 고잔가 대상 · 개별 견적</span><div class="k">${c.n} · ${yr(c)}</div><p class="none">이 차종은 상담으로 정확한 월 납입금을 안내드립니다.<br>원하시는 조건을 고르고 아래 버튼으로 문의해 주세요.</p>`}
  else if(!o){res.innerHTML=`<div class="k">${c.n} · ${yr(c)}</div><p class="none">이 조합은 금융사 견적이 나오지 않는 조건이에요.<br>주행거리나 보증금·선납금을 다르게 골라 보세요.</p>`}
  else{const pct=o.r/c.msrp*100,tot=o.m*T[S.t]+o.pre;
-  res.innerHTML=`${c.e===2?'':c.e?'<span class="est">12/5 변경 반영 예상 견적</span>':''}<div class="k">${c.n} · ${yr(c)} · ${L.t[S.t]}</div>
+  res.innerHTML=`${c.e===2?'':c.e?'<span class="est">12/5 변경 반영</span>':''}<div class="k">${c.n} · ${yr(c)} · ${L.t[S.t]}</div>
   <div class="k" style="margin-top:10px;opacity:1;font-weight:700">예상 월 납입금</div>
   <div class="big">${o.m.toLocaleString('ko-KR')}<small>원 / 월</small></div>
   <dl><div><dt>차량가</dt><dd>${won(c.msrp)}</dd></div>
@@ -371,7 +371,7 @@ async function shot(){
  const d=new Date(),ds=`${d.getFullYear()}.${d.getMonth()+1}.${d.getDate()}`;
  x.textAlign='right';x.font=F(500,26);x.globalAlpha=.6;x.fillText(ds+' 작성',W-72,158);x.globalAlpha=1;x.textAlign='left';
  let y=300;
- x.fillStyle='#5b6573';x.font=F(600,30);x.fillText(yr(c)+(c.e===2?'':c.e?' · 12/5 변경 반영 예상':''),72,y);
+ x.fillStyle='#5b6573';x.font=F(600,30);x.fillText(yr(c)+(c.e===2?'':c.e?' · 12/5 변경 반영':''),72,y);
  y+=62;x.fillStyle='#0e1116';x.font=F(800,52);x.fillText(c.n,72,y);
  y+=58;x.fillStyle='#5b6573';x.font=F(500,30);x.fillText(`${L.t[S.t]} · 연 ${L.k[S.k]} · 보증금 ${L.d[S.d]} · 선납금 ${L.p[S.p]}`,72,y);
  y+=50;x.fillStyle='#eef8fd';rr(x,72,y,W-144,250,28);x.fill();
@@ -403,7 +403,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!dlg.hidden)closeSh
 
 const tb=$('tb');
 function table(f){tb.innerHTML=C.map((c,i)=>{if(f!=='all'&&c.g!==f)return'';const v=[0,1,2].map(t=>off(c,t,0,0,0));const ms=v.map(o=>o?o.m:Infinity),lo=Math.min(...ms);
- return `<tr data-i="${i}"><td><b>${c.n}</b><small>${yr(c)}${c.e===2?'':c.e?' · <span class="e">12/5 예상</span>':''}</small></td>${ask(c)?'<td colspan="5" style="text-align:center;color:var(--pt-ink);font-weight:700">개별 견적 · 상담 시 안내</td>':`<td>${man(c.msrp)}</td>${v.map(o=>`<td class="${o&&o.m===lo?'low':''}">${o?o.m.toLocaleString('ko-KR'):'-'}</td>`).join('')}<td>${v[0]?man(v[0].r)+` <small style="display:inline">${(v[0].r/c.msrp*100).toFixed(0)}%</small>`:'-'}</td>`}</tr>`}).join('')}
+ return `<tr data-i="${i}"><td><b>${c.n}</b><small>${yr(c)}${c.e===2?'':c.e?' · <span class="e">12/5 변경</span>':''}</small></td>${ask(c)?'<td colspan="5" style="text-align:center;color:var(--pt-ink);font-weight:700">개별 견적 · 상담 시 안내</td>':`<td>${man(c.msrp)}</td>${v.map(o=>`<td class="${o&&o.m===lo?'low':''}">${o?o.m.toLocaleString('ko-KR'):'-'}</td>`).join('')}<td>${v[0]?man(v[0].r)+` <small style="display:inline">${(v[0].r/c.msrp*100).toFixed(0)}%</small>`:'-'}</td>`}</tr>`}).join('')}
 table('all');
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));table(b.dataset.f)}));
 tb.addEventListener('click',e=>{const r=e.target.closest('tr');if(!r)return;const c=C[+r.dataset.i];S.c=+r.dataset.i;S.k=0;S.d=0;S.p=0;
