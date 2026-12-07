@@ -110,7 +110,8 @@
     + '<button type="button" class="kb-close" aria-label="메뉴 닫기">×</button></div>'
     + '<div class="kb-body">' + html + '</div>'
     + '<div class="kb-sns"><a href="https://www.instagram.com/benz.kimsh/" target="_blank" rel="noopener noreferrer">📷 인스타그램</a>'
-    + '<a href="https://www.youtube.com/@benzkimsh" target="_blank" rel="noopener noreferrer">▶ 유튜브</a></div>'
+    + '<a href="https://www.youtube.com/@benzkimsh" target="_blank" rel="noopener noreferrer">▶ 유튜브</a>'
+    + '<a href="https://blog.naver.com/asuka2121" target="_blank" rel="noopener noreferrer">✏️ 블로그</a></div>'
     + '<div class="kb-foot"><a class="kb-call" href="tel:' + PHONE + '">📞 전화 상담</a>'
     + '<a class="kb-kakao" href="' + KAKAO + '" target="_blank" rel="noopener noreferrer">💬 카톡 상담</a></div>';
 
