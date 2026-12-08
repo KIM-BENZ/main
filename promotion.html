@@ -407,11 +407,44 @@ details.grp>summary:hover{background:#f8fafc}
 
 <main class="wrap" id="pdf-content">
 
-  <div class="timing"><span class="timing-tag">BEST TIMING</span><div><b>MY26 E 200은 마지막 재고 · MY27 E 200 가격 인상은 12월까지 유보</b><p>MY27 E 200은 MY26과 동일한 권장가(7,750만 / 8,100만원)로 이어지며, MY26 E 200은 재고 확인이 필수입니다.</p></div></div>
+  <!-- 12월 핵심 알림 (월마다 내용 교체) -->
+  <style>
+  .alerts{margin:22px 0 18px;background:#fff;border:1px solid #e2e8f0;border-radius:16px;box-shadow:0 1px 3px rgba(15,23,42,.06);overflow:hidden}
+  .alerts-h{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 20px;border-bottom:1px solid #eef2f6;background:#f8fafc}
+  .alerts-h b{font-size:15px;font-weight:800;color:#0f172a}
+  .alerts-h span{font-size:12px;color:#64748b}
+  .al{display:grid;grid-template-columns:76px 1fr;gap:14px;padding:16px 20px;border-top:1px solid #eef2f6}
+  .al:first-of-type{border-top:0}
+  .al-tag{align-self:start;text-align:center;font-size:11px;font-weight:800;padding:4px 0;border-radius:6px;margin-top:2px;background:#fee2e2;color:#b91c1c}
+  .al-tag.blue{background:#e0f2fe;color:#0369a1}
+  .al b{display:block;font-size:clamp(15px,2.2vw,17px);font-weight:800;color:#0f172a;line-height:1.4;word-break:keep-all}
+  .al p{margin:4px 0 0;font-size:13px;color:#475569;line-height:1.6;word-break:keep-all}
+  .al p strong{color:#0f172a}
+  .al-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+  .al-chips span{font-size:12.5px;color:#334155;background:#f1f5f9;border-radius:8px;padding:5px 9px;white-space:nowrap}
+  .al-chips em{font-style:normal;font-weight:800;color:#dc2626;margin-left:4px}
+  .al .blue-row{color:#0284c7;font-weight:800}
+  @media(max-width:600px){.al{grid-template-columns:1fr;gap:8px;padding:15px 16px}.al-tag{justify-self:start;padding:3px 9px}.alerts-h{padding:13px 16px}}
+  </style>
+  <section class="alerts" aria-label="12월 꼭 확인하세요">
+    <div class="alerts-h"><b>12월, 꼭 확인하세요</b><span>12/5 업데이트</span></div>
 
-  <div class="timing"><span class="timing-tag">BEST TIMING</span><div><b>12/5 GLE·GLS 할인 상향 · MY26 재고 소진 시 종료</b><p>GLE 450 d 쿠페 <strong>19%</strong>, AMG GLE 53 SUV·쿠페 <strong>14%</strong>, GLE 350 <strong>14%</strong>, GLS 580 <strong>13%</strong>, GLS 450 AMG Line <strong>12%</strong>, 마이바흐 GLS 600 <strong>9%</strong>까지 올랐고 24개월 무이자도 함께 받을 수 있습니다(AMG는 48개월까지). MY26 재고 한정이라 원하시는 색상은 먼저 확인해 주세요.</p></div></div>
+    <div class="al"><span class="al-tag">재고 한정</span><div>
+      <b>GLE·GLS 할인 상향 · MY26 재고 소진 시 종료</b>
+      <div class="al-chips"><span>GLE 450 d 쿠페<em>19%</em></span><span>AMG GLE 53 SUV·쿠페<em>14%</em></span><span>GLE 350<em>14%</em></span><span>GLS 580<em>13%</em></span><span>GLS 450 AMG Line<em>12%</em></span><span>마이바흐 GLS 600<em>9%</em></span></div>
+      <p>24개월 무이자 함께 적용(AMG는 48개월까지) · 원하시는 색상은 먼저 확인해 주세요.</p>
+    </div></div>
 
-  <div class="timing upd"><span class="timing-tag">12월 UPDATE</span><div><b>12월 변경 모델은 가격표에 파란색으로 표시했습니다</b><p><strong>12/5 추가 업데이트:</strong> MY26 GLE·GLS 기본 할인 최대 +9%p 상향, 장기 재고·전시 차량 추가 할인 신설. MY27 GLC 300 · MY27 E 300 할인 상향, C 200 · GLB 250 · GLE 450 금융 할인 5%, EQE·EQS 금융 할인 1% 추가 등 12월에 조건이 바뀐 모델은 아래 가격표에서 <strong>파란색 행</strong>으로 확인하실 수 있습니다.</p></div></div>
+    <div class="al"><span class="al-tag">마지막 재고</span><div>
+      <b>MY26 E 200 마지막 재고 · MY27 가격 인상 12월까지 유보</b>
+      <p>MY27 E 200도 MY26과 같은 권장가(<strong>7,750만 / 8,100만원</strong>)이며, MY26 E 200은 재고 확인이 필요합니다.</p>
+    </div></div>
+
+    <div class="al"><span class="al-tag blue">12월 변경</span><div>
+      <b>바뀐 모델은 가격표에 <span class="blue-row">파란색 행</span>으로 표시</b>
+      <p>MY27 GLC 300·E 300 할인 상향, C 200·GLB 250·GLE 450 금융 할인 5%, EQE·EQS 금융 할인 +1%, 장기 재고·전시 차량 추가 할인 신설</p>
+    </div></div>
+  </section>
 
   <!-- 12월 6대 그룹 제휴 7% 배너 (12/31 종료 후 삭제) -->
   <style>
