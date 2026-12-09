@@ -1098,7 +1098,7 @@
     .p2-car img{position:relative;z-index:1;width:108%;max-width:none;margin-right:-8%;filter:drop-shadow(0 24px 26px rgba(0,0,0,.55));opacity:0;transform:translateX(70px) scale(.98);transition:transform 1.1s cubic-bezier(.16,.84,.24,1),opacity .7s}
     .p2-s.on .p2-car img{opacity:1;transform:none}
     /* 탭 */
-    .p2-tabs{display:grid;grid-template-columns:repeat(3,1fr);margin-top:34px;border-top:1px solid rgba(255,255,255,.1)}
+    .p2-tabs{display:grid;grid-template-columns:repeat(4,1fr);margin-top:34px;border-top:1px solid rgba(255,255,255,.1)}
     .p2-tab{position:relative;background:none;border:0;color:#7d828a;text-align:left;padding:16px 4px 4px;font:inherit;cursor:pointer;transition:color .25s}
     .p2-tab small{display:block;font-size:11px;letter-spacing:1.5px;margin-bottom:3px}
     .p2-tab b{font-size:15px;font-weight:700}
@@ -1135,6 +1135,8 @@
     .p2-c.nfa .logos{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}
     .p2-c.nfa .logos i{font-style:normal;font-size:11.5px;font-weight:800;color:#dfe6ff;border:1px solid rgba(223,230,255,.25);border-radius:6px;padding:3px 8px}
     /* 사은품 */
+    .p2-plus{font-style:normal;font-size:64px;font-weight:200;line-height:.9;align-self:center;margin-right:-8px;color:var(--t-deep)}
+    @media(max-width:760px){.p2-plus{font-size:52px}}
     .p2-gwrap{display:grid;grid-template-columns:1fr 1fr;gap:16px}
     .p2-gbox{border-radius:20px;border:1px solid rgba(0,0,0,.07);background:#fff;padding:16px}
     .p2-gl{margin:0 0 12px;font-size:13px;color:#6b7078}
@@ -1238,35 +1240,49 @@
 
           <div class="p2-s" aria-hidden="true">
             <div class="p2-txt">
-              <p class="p2-eye">DECEMBER PICK · 특별 저금리</p>
-              <h2 class="p2-name">E 300 4MATIC</h2>
-              <p class="p2-sub">27년식 · EXCLUSIVE / AMG Line</p>
-              <div class="p2-num"><b data-to="14">14</b><span><small>%</small><em>최종 할인</em></span></div>
-              <div class="p2-line"><span>현금 <b class="ac">10%</b></span><span>벤츠파이낸셜 <b>4%</b></span><span><b>24개월 무이자</b> · 저금리 리스</span></div>
-              <p class="p2-price">실구매가 <b data-to="8152">8,152</b>만원부터 <span style="color:#6c7179">· 금융 이용 시</span></p>
-              <div class="p2-btns"><a class="p2-btn pri" href="quote.html">견적 받기</a><a class="p2-btn ghost" href="promotion.html">조건 자세히</a></div>
+              <p class="p2-eye">DECEMBER PICK · 대형 SUV</p>
+              <h2 class="p2-name">GLE 450 4MATIC</h2>
+              <p class="p2-sub">26년식 · 대형 SUV · 12/5 할인 상향</p>
+              <div class="p2-num"><b data-to="17">17</b><span><small>%</small><em>최종 할인</em></span></div>
+              <div class="p2-line"><span>현금 <b class="ac">12%</b></span><span>벤츠파이낸셜 <b>5%</b></span><span>쿠페는 <b>최종 19%</b> · 24개월 무이자</span></div>
+              <p class="p2-price">실구매가 <b data-to="10707">10,707</b>만원 <span style="color:#6c7179">· 금융 이용 시</span></p>
+              <div class="p2-btns"><a class="p2-btn pri" href="quote.html">견적 받기</a><a class="p2-btn ghost" href="https://kim-benz.github.io/GLE_GLS/">신형 GLE 보기</a></div>
             </div>
-            <div class="p2-car"><img src="images/models/e-class.webp" alt="E 300 4MATIC"></div>
+            <div class="p2-car"><img src="images/models/gle.webp" alt="GLE 450 4MATIC"></div>
           </div>
 
           <div class="p2-s" aria-hidden="true">
             <div class="p2-txt">
-              <p class="p2-eye">DECEMBER PICK · 24개월 무이자</p>
-              <h2 class="p2-name">GLE 450 4MATIC 쿠페</h2>
-              <p class="p2-sub">26년식 · AMG Line · 대형 SUV 12/5 할인 상향</p>
-              <div class="p2-num"><b data-to="19">19</b><span><small>%</small><em>최종 할인</em></span></div>
-              <div class="p2-line"><span>현금 <b class="ac">15%</b></span><span>벤츠파이낸셜 <b>4%</b></span><span>AMG는 <b>48개월 무이자</b></span></div>
-              <p class="p2-price">권장 소비자가 <b data-to="14250">14,250</b>만원 <span style="color:#6c7179">· 할인가는 견적으로 안내</span></p>
-              <div class="p2-btns"><a class="p2-btn pri" href="quote.html">견적 받기</a><a class="p2-btn ghost" href="https://kim-benz.github.io/GLE_GLS/">신형 GLE 보기</a></div>
+              <p class="p2-eye">DECEMBER PICK · 가격 인상 유보</p>
+              <h2 class="p2-name">E 200</h2>
+              <p class="p2-sub">27년식 · EXCLUSIVE / AMG Line · 권장가 12월까지 동결</p>
+              <div class="p2-num"><b data-to="18">18</b><span><small>%</small><em>최종 할인</em></span></div>
+              <div class="p2-line"><span>현금 <b class="ac">14%</b></span><span>벤츠파이낸셜 <b>4%</b></span><span><b>24개월 무이자</b> · 선수금 74% 이상</span></div>
+              <p class="p2-price">실구매가 <b data-to="6355">6,355</b>만원부터 <span style="color:#6c7179">· 금융 이용 시</span></p>
+              <div class="p2-btns"><a class="p2-btn pri" href="quote.html">견적 받기</a><a class="p2-btn ghost" href="promotion.html">조건 자세히</a></div>
             </div>
-            <div class="p2-car"><img src="images/models/gle-coupe.webp" alt="GLE 450 4MATIC 쿠페"></div>
+            <div class="p2-car"><img src="images/models/e-class.webp" alt="E 200"></div>
+          </div>
+
+          <div class="p2-s" aria-hidden="true">
+            <div class="p2-txt">
+              <p class="p2-eye">12월 한정 · 6대 그룹 MOU</p>
+              <h2 class="p2-name">계열사 임직원 특별 혜택</h2>
+              <p class="p2-sub">삼성 · LG · 롯데 · SK · KT · CJ 임직원 · 대표자</p>
+              <div class="p2-num"><i class="p2-plus">+</i><b data-to="7">7</b><span><small>%</small><em>추가 할인</em></span></div>
+              <div class="p2-line"><span>차종 할인에 <b class="ac">+7%</b> 추가</span><span>최대 <b>27%</b></span><span><b>12월 31일</b>까지</span></div>
+              <p class="p2-price">우리 회사가 대상인지 · 차종별 실구매가 바로 확인</p>
+              <div class="p2-btns"><a class="p2-btn pri" href="nfa.html">내 회사 확인하기</a><a class="p2-btn ghost" href="tel:01093790999">전화 상담</a></div>
+            </div>
+            <div class="p2-car"><img src="images/models/gle-coupe.webp" alt="GLE 쿠페"></div>
           </div>
 
         </div>
         <div class="p2-tabs" id="p2Tabs">
           <button class="p2-tab on"><small>01</small><b>GLC 300 · 12%</b></button>
-          <button class="p2-tab"><small>02</small><b>E 300 · 14%</b></button>
-          <button class="p2-tab"><small>03</small><b>GLE 쿠페 · 19%</b></button>
+          <button class="p2-tab"><small>02</small><b>GLE 450 · 17%</b></button>
+          <button class="p2-tab"><small>03</small><b>E 200 · 18%</b></button>
+          <button class="p2-tab"><small>04</small><b>임직원 +7%</b></button>
         </div>
         </div>
         <aside class="p2-board" id="p2Board" aria-label="포항전시장 소식">
