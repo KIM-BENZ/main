@@ -936,6 +936,15 @@ details.grp>summary:hover{background:#f8fafc}
     .nv-dots{padding:6px 0}
     .nv-pop-foot button{padding:11px}
     .nv-arrow{top:62px}
+    /* PC: 슬라이드 두 장을 나란히 표시 (2026-12-09) */
+    @media (min-width:900px) and (min-height:600px){
+      .nv-pop:has(.nv-slide + .nv-slide){max-width:720px}
+      .nv-pop{max-height:min(760px,calc(100dvh - 60px))}
+      .nv-track{transform:none!important;padding:0 12px}
+      .nv-slide{flex:1 1 0}
+      .nv-arrow,.nv-dots{display:none!important}
+      .nv-pop-foot{margin-top:12px}
+    }
   
 /* 12월 고잔가 하이라이트 */
 .rv{margin:6px 0 34px;border:1.5px solid #0284c7;border-radius:18px;background:linear-gradient(135deg,#f0f9ff 0%,#fff 60%);padding:22px 22px 18px;box-shadow:0 12px 34px -20px rgba(2,132,199,.45)}
