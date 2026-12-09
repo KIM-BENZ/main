@@ -2051,13 +2051,14 @@
       header .header-brand .advisor-info span{white-space:nowrap}
     }
     /* 구역 제목 */
-    .fx-head{margin:88px 0 20px}
-    main.container>.fx-head:first-child{margin-top:64px}
+    .fx-head{margin:64px 0 18px}
+    main.container{padding-top:44px!important}
+    main.container>.fx-head:first-child{margin-top:0}
     .fx-head span{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:2.4px;color:var(--t-soft);margin-bottom:8px}
     .fx-head span:before{content:"";width:22px;height:1px;background:var(--t-soft)}
     .fx-head h2{margin:0;font-size:28px;font-weight:800;letter-spacing:-.8px;color:#fff}
     .fx-head p{margin:6px 0 0;color:#8a8f98;font-size:14px}
-    @media (max-width:760px){.fx-head{margin-top:60px}.fx-head h2{font-size:23px}}
+    @media (max-width:760px){main.container{padding-top:36px!important}.fx-head{margin-top:48px}.fx-head h2{font-size:23px}}
     /* 차종 카드 */
     .hub-grid{gap:16px!important}
     .hub-card{background:#111214!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:18px!important;overflow:hidden;transition:opacity .7s ease,transform .6s cubic-bezier(.2,.8,.2,1),border-color .3s!important;box-shadow:none!important}
