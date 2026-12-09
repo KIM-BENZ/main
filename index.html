@@ -1028,6 +1028,7 @@
     
     <nav class="header-nav">
       <a href="promotion.html" class="header-nav-btn btn-promo"><em>12월</em>전체 프로모션</a>
+      <a href="news.html" class="header-nav-btn">벤츠 동향</a>
       <a href="#test-drive" class="header-nav-btn">시승 & 견적</a>
       <a href="#service-care" class="header-nav-btn">서비스 예약</a>
       <a href="#price-section" class="header-nav-btn">공식 가격표</a>
@@ -1308,6 +1309,11 @@
                 <div class="bd"><span class="pb-tag">보증 &amp; 고객 케어</span>
                   <div class="pb-icorow"><h4>출고 뒤에도<br>끝까지 챙깁니다</h4><span class="pb-ico" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 4 8 10v12c0 10.5 6.8 18.7 16 22 9.2-3.3 16-11.5 16-22V10Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="m16 24 6 6 11-12" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
                   <p>보증기간 · 긴급출동 · 서비스 예약</p><span class="go">보증 &amp; 케어 보기 →</span></div>
+              </a>
+              <a class="pb-card ico" href="news.html">
+                <div class="bd"><span class="pb-tag">매일 아침 업데이트</span>
+                  <div class="pb-icorow"><h4>오늘의<br>벤츠 소식</h4><span class="pb-ico" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="7" y="9" width="34" height="30" rx="5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 18h20M14 25h20M14 32h12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span></div>
+                  <p>신차 · 국내 판매 · 기술 소식 한글 정리</p><span class="go">벤츠 동향 보기 →</span></div>
               </a>
               <a class="pb-card ico" href="quote.html">
                 <div class="bd"><span class="pb-tag">견적 시뮬레이션</span>
@@ -2173,6 +2179,12 @@
     .header-brand h1{color:#111214!important}
     .header-brand .advisor-info{color:#6b7078!important}
     .header-brand .advisor-info span{color:var(--t-deep)!important}
+    @media (min-width:901px) and (max-width:1240px){
+      .header-nav{gap:.15rem!important}
+      .header-nav-btn{padding:.45rem .6rem!important;font-size:.84rem!important;white-space:nowrap}
+      .header-nav-btn[href="#price-section"]{display:none!important}
+      header .header-brand .advisor-info{white-space:nowrap;font-size:.7rem!important}
+    }
     .header-nav-btn.btn-promo{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--t-deep)!important;border-radius:999px;padding:.45rem .95rem!important;color:#111214!important;font-weight:800!important;transition:background .25s,color .25s,box-shadow .25s}
     .header-nav-btn.btn-promo em{font-style:normal;font-size:.68rem;font-weight:800;color:#fff;background:var(--t-deep);border-radius:999px;padding:2px 7px}
     .header-nav-btn.btn-promo:hover em{background:#fff;color:#111214}

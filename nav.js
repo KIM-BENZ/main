@@ -19,6 +19,9 @@
       { name: '보증 & 서비스', sub: '보증기간 · 고객 케어', url: MAIN + 'service.html' },
       { name: '전 차종 공식 가격표', sub: 'PDF', url: MAIN + 'pdf/price_list.pdf', ext: true }
     ]},
+    { group: '벤츠 소식', items: [
+      { name: '벤츠 동향 · 오늘의 벤츠 소식', sub: '매일 아침 업데이트', url: MAIN + 'news.html' }
+    ]},
     { group: '신차 · 모델', items: [
       { name: '전 차종 제원 · 가격표', sub: '세단 · SUV · 쿠페 · 전기차', url: MAIN + 'models.html' },
       { name: 'Electric GLB', sub: '사전계약', url: 'https://kim-benz.github.io/GLB_EV/' },

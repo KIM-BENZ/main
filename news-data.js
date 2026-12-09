@@ -1,0 +1,121 @@
+/* 벤츠 동향 데이터 — 매일 아침 '오늘의 벤츠 소식' 작업에서 맨 위에 새 항목을 추가합니다.
+   항목 형식:
+   { date:'YYYY-MM-DD', cat:'신차|국내|기술|브랜드|안전|관리 팁', title:'제목',
+     points:['요약 1','요약 2','요약 3'], local:'포항 고객 포인트 (선택)',
+     img:'images/...(선택)', imgFit:'contain|cover', imgCap:'사진 설명(선택)',
+     sources:[{name:'매체명 날짜', url:'https://...'}], links:[{name:'관련 페이지', url:'...'}] }
+*/
+window.BENZ_NEWS = [
+  {
+    date: '2026-12-09', cat: '국내',
+    title: 'E-클래스 vs BMW 5시리즈, 올해 수입 세단 1위는 12월에 결정',
+    points: [
+      '1~11월 누적 등록 E-클래스 2만 2,371대, 5시리즈 2만 1,103대로 E-클래스가 1,268대 앞서 있습니다.',
+      '11월 한 달은 5시리즈 2,186대, E-클래스 1,338대로 BMW가 격차를 좁혔습니다.',
+      '연간 1위는 12월 등록 실적으로 갈릴 전망입니다. (KAIDA 등록 자료, 고성능·순수전기 모델 제외 기준)'
+    ],
+    local: '12월 E 200(27년식)은 최종 18%, 권장가 인상은 12월까지 유보 중입니다. 포항전시장에서 재고와 견적을 바로 확인해 드립니다.',
+    img: 'images/models/e-class.webp', imgFit: 'contain',
+    sources: [{ name: '오토뷰 2026.12.5', url: 'https://www.autoview.co.kr/ko-kr/articles/102820' }],
+    links: [{ name: '12월 프로모션', url: 'promotion.html' }, { name: '견적 내보기', url: 'quote.html' }]
+  },
+  {
+    date: '2026-12-08', cat: '브랜드',
+    title: '메르세데스 F1, 드라이버·컨스트럭터 두 타이틀 모두 차지',
+    points: [
+      '키미 안토넬리가 멕시코 GP에서 20세 68일의 나이로 F1 역대 최연소 월드 챔피언에 올랐습니다.',
+      '메르세데스-AMG 페트로나스 F1팀은 브라질(상파울루) GP에서 통산 9번째 컨스트럭터 챔피언십을 확정했습니다.',
+      '팀이 컨스트럭터 타이틀을 다시 가져온 것은 2021년 이후 처음입니다.'
+    ],
+    local: 'F1 기술은 AMG 모델로 이어집니다. AMG 시승·견적은 포항전시장으로 문의 주세요.',
+    sources: [
+      { name: '오토뷰 2026.11.3', url: 'https://www.autoview.co.kr/ko-kr/articles/102328' },
+      { name: 'Formula1.com', url: 'https://www.formula1.com/en/latest/article/mercedes-incredible-success-through-formula-1-history.7yLliKc36ZI9pd7xzNYFwq' }
+    ]
+  },
+  {
+    date: '2026-12-07', cat: '안전',
+    title: '신형 GLE, 2026 유로 NCAP 최고 등급 별 5개',
+    points: [
+      '강화된 2026년 기준으로 평가한 유로 NCAP에서 부분변경 GLE가 별 5개를 받았습니다.',
+      '항목별로 안전운전 74%, 사고회피 87%, 충돌보호 90%, 사고 후 안전 92%를 기록했습니다.',
+      '유로 NCAP은 GLE가 올해 평가 차량 가운데 처음으로 2027년 별 5개 기준까지 충족했다고 밝혔습니다.'
+    ],
+    local: '신형 GLE는 포항전시장에서 상담 가능합니다. 12월 GLE 450은 최종 17%, GLE 450 d 쿠페는 최종 19%입니다.',
+    img: 'images/models/gle.webp', imgFit: 'contain',
+    sources: [
+      { name: 'Mercedes-Benz Group 2026.11.30', url: 'https://group.mercedes-benz.com/technology/innovation/development/euro-ncap-gle.html' },
+      { name: '오토뷰', url: 'https://www.autoview.co.kr/ko-kr/articles/102769' }
+    ],
+    links: [{ name: '신형 GLE 안내', url: 'https://kim-benz.github.io/GLE_GLS/' }]
+  },
+  {
+    date: '2026-12-06', cat: '기술',
+    title: '벤츠 × 메타, AI 글래스를 차량과 연동',
+    points: [
+      '메르세데스-벤츠가 메타와 협업해 운전자가 쓴 AI 글래스와 차량 오디오를 연동합니다. 자동차 회사로는 처음입니다.',
+      '내비게이션 안내, MBUX 버추얼 어시스턴트, 메시지, 전화 통화를 글래스로 따로 들을 수 있습니다.',
+      '음악은 차량 스피커로 계속 나오고, 통화 중에도 글래스와 차량 오디오를 오갈 수 있습니다.'
+    ],
+    local: 'MB.OS 탑재 모델부터 적용될 예정이며, 국내 적용 시기는 아직 발표되지 않았습니다.',
+    sources: [
+      { name: 'Mercedes-Benz Group 2026.12.1', url: 'https://group.mercedes-benz.com/technology/innovation/collaboration/ai-glasses.html' },
+      { name: '오토뷰', url: 'https://www.autoview.co.kr/ko-kr/articles/102796' }
+    ]
+  },
+  {
+    date: '2026-12-06', cat: '국내',
+    title: '벤츠코리아 직판제 안착, 10월 6,744대로 반등',
+    points: [
+      '벤츠코리아의 10월 국내 신규 등록은 6,744대로 전월보다 23.1%, 전년 같은 달보다 15.5% 늘었습니다.',
+      '7월 3,959대에서 8월, 9월을 거쳐 10월까지 매달 증가했습니다.',
+      '10월에는 올해 처음으로 월간 판매에서 BMW를 앞섰습니다. (KAIDA 기준)'
+    ],
+    local: '직판제로 전국 어디서나 같은 가격·조건이 적용됩니다. 포항에서도 서울과 똑같은 조건으로 구매하실 수 있습니다.',
+    img: 'images/showroom-pohang.jpg', imgFit: 'cover', imgCap: '메르세데스-벤츠 포항전시장',
+    sources: [
+      { name: '이코노미스트 2026.11.4', url: 'https://economist.co.kr/article/view/ecn202611040009' },
+      { name: '더팩트', url: 'https://news.tf.co.kr/read/car/2387368.htm' }
+    ]
+  },
+  {
+    date: '2026-12-06', cat: '관리 팁',
+    title: '겨울철 전기차 관리 팁',
+    points: [
+      '추운 날엔 출발 전 앱으로 실내와 배터리를 미리 데우면 주행거리 손실을 줄일 수 있습니다.',
+      '가능하면 실내·지하 주차장에 세우고, 충전은 주행 직후 배터리가 따뜻할 때 하는 것이 좋습니다.',
+      '타이어 공기압은 기온이 내려가면 낮아지니 한 달에 한 번은 확인해 주세요.'
+    ],
+    local: '전기차 겨울 점검이나 사용법이 궁금하시면 포항전시장으로 편하게 연락 주세요.',
+    img: 'images/glc-hero.jpg', imgFit: 'cover', imgCap: 'The All-New Electric GLC'
+  },
+  {
+    date: '2026-12-05', cat: '신차',
+    title: '디 올-뉴 일렉트릭 GLB 국내 출시',
+    points: [
+      '국내에는 GLB 250+ 일렉트릭이 먼저 나왔고, 가격은 6,990만원입니다.',
+      '국내 인증 주행거리는 최대 435km입니다. 휠베이스가 60mm 길어져 트렁크는 최대 1,715리터까지 늘어납니다.',
+      'MB.OS와 4세대 MBUX가 들어가고, 티맵 오토 내비게이션 등 국내 서비스를 지원합니다.'
+    ],
+    local: '포항전시장에서 GLB 전기차 상담과 재고 확인이 가능합니다.',
+    img: 'images/models/the-all-new-electric-glb.webp', imgFit: 'contain',
+    sources: [
+      { name: '오토뷰', url: 'https://www.autoview.co.kr/ko-kr/articles/102570' },
+      { name: '연합뉴스 2026.11.19', url: 'https://www.koreancenter.or.kr/news/articleView.html?idxno=1441858' }
+    ],
+    links: [{ name: 'Electric GLB 안내', url: 'https://kim-benz.github.io/GLB_EV/' }]
+  },
+  {
+    date: '2026-12-05', cat: '신차',
+    title: '2026년 벤츠 신차 총정리',
+    points: [
+      '새 플랫폼 기반 신차: 디 올-뉴 일렉트릭 CLA·CLA 하이브리드, 일렉트릭 GLC, 일렉트릭 GLB',
+      '부분변경: S-클래스·마이바흐 S, GLE·GLE 쿠페, GLS 등 최상위 차량과 SUV 라인업',
+      '올해 벤츠코리아가 밝힌 계획은 새 플랫폼 4종과 부분변경 6종이며, 새 V-클래스도 사전계약을 받고 있습니다.'
+    ],
+    local: '차종별 안내 페이지에서 사양과 12월 조건을 한눈에 보실 수 있습니다.',
+    img: 'images/models/the-all-new-electric-cla.webp', imgFit: 'contain',
+    sources: [{ name: 'OSEN', url: 'https://osen.co.kr/article/G1112732337' }],
+    links: [{ name: '전 차종 제원', url: 'models.html' }]
+  }
+];
