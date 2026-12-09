@@ -1928,12 +1928,30 @@
     .nv-arrow{top:62px}
   </style>
   
-  <div class="nv-pop-dim" id="nvPop" role="dialog" aria-modal="true" aria-label="12월 전시장 방문 쿠션 겸 담요 증정 안내">
+  <div class="nv-pop-dim" id="nvPop" role="dialog" aria-modal="true" aria-label="포항전시장 안내">
     <div class="nv-pop">
      <div class="nv-viewport" id="nvView">
       <button type="button" class="nv-arrow prev" id="nvPrev" aria-label="이전">‹</button>
       <button type="button" class="nv-arrow next" id="nvNext" aria-label="다음">›</button>
       <div class="nv-track" id="nvTrack">
+      <!-- 슬라이드: E 200 타이어 무상수리 안내 (벤츠코리아 고객통지문, 2027-01-04부터 시행) -->
+      <div class="nv-slide">
+      <a href="images/notice/e200-tire-notice.jpg" target="_blank" rel="noopener"><img src="images/notice/e200-tire-dot.jpg" alt="타이어 생산년도(DOT) 확인 방법" style="background:#fff"></a>
+      <div class="nv-pop-body">
+        <span class="nv-pop-tag">E 200 고객 무상수리 안내</span>
+        <h3>E 200 고객님,<br>타이어 DOT를 확인해 주세요</h3>
+        <p>일부 타이어 접지면에서 작은 고무 조각이 떨어질 수 있어 벤츠코리아가 자발적으로 무상 교환해 드립니다.</p>
+        <ul>
+          <li><b>대상 차량</b> E 200 (2024.2.28 ~ 2026.9.4 제작)</li>
+          <li><b>대상 타이어</b> EcoContact 6 Q 225/55 R18 · DOT 0122 ~ 2426</li>
+          <li><b>시행</b> 2027년 1월 4일부터 (타이어 생산일로부터 6년 이내, 주행거리 무관)</li>
+          <li><b>내용</b> 점검 후 같은 축 양쪽 타이어 무상 교환</li>
+        </ul>
+        <a class="nv-pop-cta" href="images/notice/e200-tire-notice.jpg" target="_blank" rel="noopener">📄 고객통지문 전체 보기</a>
+        <a class="nv-pop-call" href="tel:01093790999">📞 내 차 대상 여부 문의 · 010-9379-0999</a>
+        <div class="nv-pop-note">* 잔여 홈 깊이 1.6mm 미만 타이어는 교환 대상에서 제외됩니다. 벤츠 콜센터 080-001-1886</div>
+      </div>
+      </div>
       <!-- 슬라이드: 12월 전시장 방문 상담 캠페인 (담요 증정, 12/1~12/31) -->
       <div class="nv-slide" data-end="2027-01-01T00:00:00+09:00">
       <img src="images/blanket-dec.png" alt="메르세데스-벤츠 쿠션 겸 담요 증정">
@@ -1964,7 +1982,7 @@
   <script>
   (function(){
     var pop = document.getElementById('nvPop');
-    var END = new Date('2027-01-01T00:00:00+09:00');   // 이 시각 이후 팝업 전체 자동 미노출
+    var END = new Date('2027-02-01T00:00:00+09:00');   // 이 시각 이후 팝업 전체 자동 미노출
     var KEY = 'nvPopHide_202612';
     var now = new Date();
     if (now >= END) return;
