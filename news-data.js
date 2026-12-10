@@ -7,6 +7,23 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2026-12-10', cat: '신차',
+    title: '신형 EQS, 연말 국내 출시 예정 — 800V·WLTP 최대 926km',
+    points: [
+      '벤츠코리아가 올해 신차 11종의 마지막으로 부분변경 신형 EQS를 연말에 내놓을 예정이라고 보도됐습니다.',
+      '해외 발표 기준 800V 시스템으로 바뀌었고, 배터리는 122kWh(EQS 450+ 등)로 늘었습니다. 주행거리는 EQS 450+가 유럽 WLTP 최대 926km입니다.',
+      '800V 충전기에서 최대 350kW로 충전해 10분에 최대 320km(EQS 450+, WLTP)를 더 달릴 수 있고, 요크형 스티어 바이 와이어는 선택 사양으로 나중에 추가됩니다.'
+    ],
+    local: '국내 인증 주행거리와 가격은 아직 발표 전입니다. 출시 일정이 확정되면 포항전시장에서 바로 안내해 드립니다.',
+    img: 'images/news/20261210.jpg', imgFit: 'contain',
+    sources: [
+      { name: '글로벌이코노믹 2026.11.26', url: 'https://www.g-enews.com/article/Industry/2026/11/20261126160500490631a5c2dd38_1' },
+      { name: '브릿지경제 2026.11.25', url: 'https://www.viva100.com/article/20261125501353' },
+      { name: 'paultan.org 2026.4.14', url: 'https://paultan.org/2026/04/14/2026-mercedes-benz-eqs-facelift-debuts/' }
+    ],
+    links: [{ name: '전체 모델 보기', url: 'models.html' }, { name: '견적 내보기', url: 'quote.html' }]
+  },
+  {
     date: '2026-12-09', cat: '국내',
     title: 'E-클래스 vs BMW 5시리즈, 올해 수입 세단 1위는 12월에 결정',
     points: [
