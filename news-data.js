@@ -7,6 +7,24 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2026-12-11', cat: '신차',
+    title: '전기 AMG C 53 공개 — 671마력·WLTP 최대 666km',
+    points: [
+      '메르세데스-AMG가 새 전기 C-클래스의 첫 AMG 모델인 C 53 4MATIC을 공개했습니다(2026년 12월 9일 보도).',
+      '앞·뒤 모터로 최고 500kW(671마력), 최대토크 1,080Nm를 내며, 발표 기준 0→100km/h 약 3.2초입니다.',
+      '94kWh 배터리와 800V 시스템으로 WLTP 591~666km를 달리고, 최대 330kW 급속충전 시 10→80%가 약 22분 걸립니다.',
+      'AMGFORCE Sport+ 모드는 가상 변속감과 AMG 6기통 사운드를 재현하며, 리어 액슬 스티어링은 선택 사양입니다.'
+    ],
+    local: '국내 출시 일정과 가격은 아직 발표되지 않았습니다. 소식이 나오면 포항전시장에서 바로 안내해 드리고, 현재 판매 중인 AMG 모델 상담·시승은 언제든 가능합니다.',
+    img: 'images/news/20261211.jpg', imgFit: 'contain',
+    sources: [
+      { name: 'Electrek 2026.12.9', url: 'https://electrek.co/2026/12/09/mercedes-amg-c-53-electric-671-hp-414-mile-range/' },
+      { name: '디지털포커스 2026.12.10', url: 'https://www.digitalfocus.news/news/articleView.html?idxno=26131' },
+      { name: 'Jalopnik 2026.12.8', url: 'https://www.jalopnik.com/2340241/2028-mercedes-amg-c53-electric-reveal-specs-details/' }
+    ],
+    links: [{ name: '전체 모델 보기', url: 'models.html' }, { name: '이달의 프로모션', url: 'promotion.html' }]
+  },
+  {
     date: '2026-12-10', cat: '신차',
     title: '신형 EQS, 연말 국내 출시 예정 — 800V·WLTP 최대 926km',
     points: [
