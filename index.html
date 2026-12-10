@@ -1305,6 +1305,10 @@
                   <div class="pb-logos"><i>삼성</i><i>LG</i><i>롯데</i><i>SK</i><i>KT</i><i>CJ</i></div>
                   <span class="go">내 회사 확인하기 →</span></div>
               </a>
+              <a class="pb-card" href="tel:01093790999" data-end="2027-01-01T00:00:00+09:00" onclick="if(window.nvPopOpen){event.preventDefault();nvPopOpen('aot')}">
+                <div class="ph" style="background-image:url('images/aot-invite.jpg');background-color:#0a0a0b"></div>
+                <div class="bd"><span class="pb-tag">출고 고객 초청 · 12월까지</span><h4>S-Class와 예술 여행</h4><p>S-Class 시승 · 사유원 · 간송미술관</p><span class="go">초청 안내 보기 →</span></div>
+              </a>
               <a class="pb-card" href="lease.html">
                 <div class="ph" style="background-image:url('images/gle-gls-hero.jpg')"></div>
                 <div class="bd"><span class="pb-tag">고잔가 운용리스</span><h4>월 납입금은 가볍게</h4><p>KB·하나캐피탈 · 12월 31일까지</p><span class="go">월 납입금 계산하기 →</span></div>
@@ -1950,6 +1954,10 @@
       .nv-arrow,.nv-dots{display:none!important}
       .nv-pop-foot{margin-top:12px}
     }
+      /* PC: 슬라이드 세 장일 때 (2026-12-10) */
+    @media (min-width:780px) and (min-height:560px){
+      .nv-pop:has(.nv-slide + .nv-slide + .nv-slide){max-width:1060px}
+    }
   </style>
   
   <div class="nv-pop-dim" id="nvPop" role="dialog" aria-modal="true" aria-label="포항전시장 안내">
@@ -1974,6 +1982,23 @@
         <a class="nv-pop-cta" href="https://blog.naver.com/asuka2121/224509720434" target="_blank" rel="noopener">📝 블로그에서 자세히 보기</a>
         <a class="nv-pop-call" href="tel:01093790999" style="white-space:nowrap;letter-spacing:-.2px">📞 대상 여부 문의 010-9379-0999</a>
         <div class="nv-pop-note">* 잔여 홈 깊이 1.6mm 미만 타이어는 교환 대상에서 제외됩니다. 벤츠 콜센터 080-001-1886</div>
+      </div>
+      </div>
+      <!-- 슬라이드: The Art of Tranquility 고객 초청 (TEV 플러스 출고 고객, 2026.10~12) -->
+      <div class="nv-slide" data-key="aot" data-end="2027-01-01T00:00:00+09:00">
+      <img class="nv-cover" src="images/aot-invite.jpg" alt="The Art of Tranquility 고객 초청 - The New S-Class">
+      <div class="nv-pop-body">
+        <span class="nv-pop-tag">TEV 플러스 출고 고객 초청</span>
+        <h3>The New S-Class와 함께하는<br>예술과 평온의 하루</h3>
+        <p>중앙모터스가 고객님을 대구·경북의 두 문화 공간으로 초대합니다.</p>
+        <ul>
+          <li><b>시승</b> The New S-Class 하루 시승 (09~18시)</li>
+          <li><b>사유원</b> 팔공산 정원 산책 · 웰컴 티</li>
+          <li><b>간송미술관</b> 겸재 정선 특별전 · 도록 증정</li>
+        </ul>
+        <a class="nv-pop-cta" href="tel:01093790999">📞 참여 신청 문의하기</a>
+        <a class="nv-pop-call" href="sms:01093790999">💬 문자 문의 · 010-9379-0999</a>
+        <div class="nv-pop-note">* TEV 플러스 출고 고객 대상 · 12월까지 · 비용 무료 · 사전 예약제</div>
       </div>
       </div>
       <!-- 슬라이드: 12월 전시장 방문 상담 캠페인 (담요 증정, 12/1~12/31) -->
@@ -2026,10 +2051,10 @@
     var today = now.toISOString().slice(0,10);
     var hidden = null;
     try { hidden = localStorage.getItem(KEY); } catch(e) {}
-    if (hidden === today) return;
-    try { if (sessionStorage.getItem('nvPopClosed_202612')) return; } catch(e) {}
+    var skipAuto = (hidden === today);
+    try { if (sessionStorage.getItem('nvPopClosed_202612')) skipAuto = true; } catch(e) {}
   
-    setTimeout(function(){ pop.classList.add('show'); }, 600);
+    if (!skipAuto) setTimeout(function(){ pop.classList.add('show'); }, 600);
   
     function close(){ pop.classList.remove('show'); try { sessionStorage.setItem('nvPopClosed_202612','1'); } catch(e) {} }
     document.getElementById('nvPopClose').onclick = close;
@@ -2063,6 +2088,12 @@
       if (e.key === 'ArrowLeft') go(idx-1);
       if (e.key === 'ArrowRight') go(idx+1);
     });
+    // 다른 곳(허브 카드 등)에서 특정 장을 열 때: nvPopOpen('aot')
+    window.nvPopOpen = function(key){
+      var k = 0;
+      [].forEach.call(track.children, function(sl,i){ if (sl.getAttribute('data-key') === key) k = i; });
+      pop.classList.add('show'); setTimeout(function(){ go(k); }, 50);
+    };
     pop.addEventListener('click', function(e){ if (e.target === pop) close(); });
     document.addEventListener('keydown', function(e){ if (e.key === 'Escape') close(); });
   })();
@@ -2425,6 +2456,7 @@
   <script>
   (function(){
     var roll=document.getElementById('pbRoll'),tr=document.getElementById('pbTrack');if(!roll||!tr)return;
+    [].slice.call(tr.querySelectorAll('[data-end]')).forEach(function(c){if(new Date()>=new Date(c.getAttribute('data-end')))c.parentNode.removeChild(c)});
     var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
     var k=new Date(Date.now()+9*3600e3),M=k.getUTCMonth()+1,D=k.getUTCDate();
     document.getElementById('pbDate').textContent=(M<10?'0':'')+M+'.'+(D<10?'0':'')+D+' ('+'일월화수목금토'[k.getUTCDay()]+')';

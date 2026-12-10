@@ -976,7 +976,11 @@ details.grp>summary:hover{background:#f8fafc}
 .rv-models b{display:block;font-size:12px;color:#0369a1;margin-bottom:6px}
 .rv-models span{display:inline-block;font-size:12.5px;color:#0f172a;background:#f1f5f9;border-radius:999px;padding:3px 9px;margin:0 4px 5px 0}
 @media(max-width:600px){.rv-models{grid-template-columns:1fr}}
-</style>
+    /* PC: 슬라이드 세 장일 때 (2026-12-10) */
+    @media (min-width:780px) and (min-height:560px){
+      .nv-pop:has(.nv-slide + .nv-slide + .nv-slide){max-width:1060px}
+    }
+  </style>
   
   <div class="nv-pop-dim" id="nvPop" role="dialog" aria-modal="true" aria-label="포항전시장 안내">
     <div class="nv-pop">
@@ -1000,6 +1004,23 @@ details.grp>summary:hover{background:#f8fafc}
         <a class="nv-pop-cta" href="https://blog.naver.com/asuka2121/224509720434" target="_blank" rel="noopener">📝 블로그에서 자세히 보기</a>
         <a class="nv-pop-call" href="tel:01093790999" style="white-space:nowrap;letter-spacing:-.2px">📞 대상 여부 문의 010-9379-0999</a>
         <div class="nv-pop-note">* 잔여 홈 깊이 1.6mm 미만 타이어는 교환 대상에서 제외됩니다. 벤츠 콜센터 080-001-1886</div>
+      </div>
+      </div>
+      <!-- 슬라이드: The Art of Tranquility 고객 초청 (TEV 플러스 출고 고객, 2026.10~12) -->
+      <div class="nv-slide" data-key="aot" data-end="2027-01-01T00:00:00+09:00">
+      <img class="nv-cover" src="images/aot-invite.jpg" alt="The Art of Tranquility 고객 초청 - The New S-Class">
+      <div class="nv-pop-body">
+        <span class="nv-pop-tag">TEV 플러스 출고 고객 초청</span>
+        <h3>The New S-Class와 함께하는<br>예술과 평온의 하루</h3>
+        <p>중앙모터스가 고객님을 대구·경북의 두 문화 공간으로 초대합니다.</p>
+        <ul>
+          <li><b>시승</b> The New S-Class 하루 시승 (09~18시)</li>
+          <li><b>사유원</b> 팔공산 정원 산책 · 웰컴 티</li>
+          <li><b>간송미술관</b> 겸재 정선 특별전 · 도록 증정</li>
+        </ul>
+        <a class="nv-pop-cta" href="tel:01093790999">📞 참여 신청 문의하기</a>
+        <a class="nv-pop-call" href="sms:01093790999">💬 문자 문의 · 010-9379-0999</a>
+        <div class="nv-pop-note">* TEV 플러스 출고 고객 대상 · 12월까지 · 비용 무료 · 사전 예약제</div>
       </div>
       </div>
       <!-- 슬라이드: 12월 전시장 방문 상담 캠페인 (담요 증정, 12/1~12/31) -->
