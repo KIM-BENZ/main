@@ -7,6 +7,24 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2026-12-12', cat: '브랜드',
+    title: '벤츠, 독일 생산거점 모두 유지 — 70억 유로 이상 투자 노사 합의 최종 승인',
+    points: [
+      '메르세데스-벤츠가 독일 공장을 모두 유지하는 노사 합의안이 노사 양측 기구의 승인을 받았다고 12월 10일(현지시간) 발표했습니다.',
+      '완성차·부품 공장에 70억 유로(약 10조 원) 이상을 투자하며, 검토되던 공장 폐쇄 없이 생산을 이어갑니다.',
+      '주 35시간 근무자는 추가 보수 없이 매주 2시간 30분을 더 일하고 일부 수당도 줄어들며, 이 조치는 늦어도 2031년 말까지 적용됩니다.',
+      '그룹 경영이사회는 2026년 성과급의 20%를 받지 않기로 했습니다.'
+    ],
+    local: '이번 발표와 관련한 국내 판매 가격·조건 변경 소식은 없습니다. 모델별 상담과 시승은 포항전시장에서 언제든 가능합니다.',
+    img: 'images/news/20261212.jpg', imgFit: 'contain',
+    sources: [
+      { name: '오토트리뷴 2026.12.11', url: 'https://www.autotribune.co.kr/news/articleView.html?idxno=48188' },
+      { name: '로이터(TimesLIVE) 2026.12.10', url: 'https://www.timeslive.co.za/motoring/2026-12-10-mercedes-labour-pact-clears-final-hurdle-as-managers-accept-bonus-cuts/' },
+      { name: '아시아투데이 2026.12.7', url: 'https://www.asiatoday.co.kr/kn/view.php?key=20261207010002386' }
+    ],
+    links: [{ name: '전체 모델 보기', url: 'models.html' }, { name: '견적 문의', url: 'quote.html' }]
+  },
+  {
     date: '2026-12-11', cat: '신차',
     title: '전기 AMG C 53 공개 — 671마력·WLTP 최대 666km',
     points: [
