@@ -1277,12 +1277,12 @@
           <div class="p2-s" aria-hidden="true">
             <div class="p2-txt">
               <p class="p2-eye">12월 한정 · MBK-NFA 파트너십</p>
-              <h2 class="p2-name">NFA 체결 기업 특별 프로그램</h2>
-              <p class="p2-sub">NFA 체결 기업 · 계열사 (삼성 · LG · 롯데 · SK · KT · CJ)</p>
-              <div class="p2-num"><i class="p2-plus">+</i><b data-to="7">7</b><span><small>%</small><em>추가 할인</em></span></div>
-              <div class="p2-line"><span>차종 할인에 <b class="ac">+7%</b> 추가</span><span>최대 <b>27%</b></span><span><b>12월 31일</b>까지</span></div>
-              <p class="p2-price">우리 회사가 대상인지 · 차종별 실구매가 바로 확인</p>
-              <div class="p2-btns"><a class="p2-btn pri" href="nfa.html">내 회사 확인하기</a><a class="p2-btn ghost" href="tel:01093790999">전화 상담</a></div>
+              <h2 class="p2-name">NFA 파트너십 특별 프로모션</h2>
+              <p class="p2-sub">NFA 체결·협의 지정 기업 및 계열사 한정</p>
+              <div class="p2-num"><b>NFA</b><span><em>파트너십 프로모션</em></span></div>
+              <div class="p2-line"><span>E · GLC · GLE</span><span>제한된 기간·모델</span><span><b>12월 31일</b>까지</span></div>
+              <p class="p2-price">적용 대상 여부는 상담 시 개별 안내드립니다</p>
+              <div class="p2-btns"><a class="p2-btn pri" href="nfa.html">프로모션 안내 보기</a><a class="p2-btn ghost" href="tel:01093790999">전화 상담</a></div>
             </div>
             <div class="p2-car"><img src="images/models/gle-coupe.webp" alt="GLE 쿠페"></div>
           </div>
@@ -1292,7 +1292,7 @@
           <button class="p2-tab on"><small>01</small><b>GLC 300 · 12%</b></button>
           <button class="p2-tab"><small>02</small><b>GLE 450 · 17%</b></button>
           <button class="p2-tab"><small>03</small><b>E 200 · 18%</b></button>
-          <button class="p2-tab"><small>04</small><b>NFA +7%</b></button>
+          <button class="p2-tab"><small>04</small><b>NFA 파트너십</b></button>
         </div>
         </div>
         <aside class="p2-board" id="p2Board" aria-label="포항전시장 소식">
@@ -1301,9 +1301,8 @@
             <div class="pb-track" id="pbTrack">
               <a class="pb-card nfa" href="nfa.html">
                 <div class="bd"><span class="pb-tag">MBK-NFA 파트너십 특별 프로그램</span>
-                  <div class="pb-nfa"><h4>NFA 체결<br>기업·계열사</h4><b>+7<small>%</small></b></div>
-                  <div class="pb-logos"><i>삼성</i><i>LG</i><i>롯데</i><i>SK</i><i>KT</i><i>CJ</i></div>
-                  <span class="go">내 회사 확인하기 →</span></div>
+                  <div class="pb-nfa"><h4>NFA 파트너십<br>12월 특별 프로모션</h4></div>
+                                    <span class="go">프로모션 안내 보기 →</span></div>
               </a>
               <a class="pb-card" href="tel:01093790999" data-end="2027-01-01T00:00:00+09:00" onclick="if(window.nvPopOpen){event.preventDefault();nvPopOpen('aot')}">
                 <div class="ph" style="background-image:url('images/aot-invite.jpg');background-color:#0a0a0b"></div>
@@ -1407,7 +1406,7 @@
       size();RM&&draw(0);addEventListener('resize',function(){clearTimeout(size.t);size.t=setTimeout(function(){size();RM&&draw(0)},200)});
       go();document.addEventListener('visibilitychange',function(){document.hidden?stop():go()})})();
     function count(el,to,dur){if(RM)return;var t0=null;function f(t){t0=t0||t;var k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,4);el.textContent=Math.round(to*e).toLocaleString('ko-KR');k<1&&requestAnimationFrame(f)}requestAnimationFrame(f)}
-    function play(s){var b=s.querySelector('.p2-num b'),p=s.querySelector('.p2-price b');b&&count(b,+b.dataset.to,1200);p&&count(p,+p.dataset.to,1300)}
+    function play(s){var b=s.querySelector('.p2-num b'),p=s.querySelector('.p2-price b');b&&b.dataset.to&&count(b,+b.dataset.to,1200);p&&count(p,+p.dataset.to,1300)}
     /* 슬라이드 + 탭 */
     (function(){var hero=document.getElementById('p2Hero'),S=hero.querySelectorAll('.p2-s'),B=hero.querySelectorAll('.p2-tab'),c=0,t=null,T=5000;hero.style.setProperty('--p2-t',T+'ms');
       function go(n){n=(n+S.length)%S.length;if(n===c)return;S[c].classList.remove('on');S[c].setAttribute('aria-hidden','true');B[c].classList.remove('on');c=n;S[c].classList.add('on');S[c].setAttribute('aria-hidden','false');void B[c].offsetWidth;B[c].classList.add('on');play(S[c])}
@@ -1448,7 +1447,7 @@
         </div>
       </a>
 
-      <!-- 12월 NFA 체결 기업 특별 프로그램 배너 (12/31 종료 후 삭제) -->
+      <!-- 12월 NFA 파트너십 프로모션 배너 (12/31 종료 후 삭제) -->
       <style>
       .nfa-hub .nh-co{font-size:1.45rem;font-weight:900;letter-spacing:.01em;line-height:1.25;word-break:keep-all}
       .nfa-hub .nh-co i{font-style:normal;opacity:.45;font-weight:500;margin:0 .15em}
@@ -1457,8 +1456,8 @@
       @media (max-width:620px){.lease-banner.nfa-hub{flex-direction:column;align-items:stretch;gap:.8rem}.nfa-hub .lb-go{text-align:center;padding:.7rem 1rem;font-size:.95rem}.nfa-hub .nh-co{font-size:1.35rem;white-space:nowrap}.nfa-hub .nh-co i{margin:0 .08em}}
       </style>
       <a href="nfa.html" class="lease-banner nfa-hub" style="grid-column:1/-1;margin:0">
-        <span class="lb-text"><small>12월 한정 · MBK-NFA 체결 기업 특별 프로그램</small><span class="nh-co">삼성<i>·</i>LG<i>·</i>롯데<i>·</i>SK<i>·</i>KT<i>·</i>CJ</span><span class="nh-tx">추가 <b>7%</b> 할인 · 최대 27%</span></span>
-        <span class="lb-go">차종별 실구매가 확인하기 →</span>
+        <span class="lb-text"><small>12월 한시 · MBK-NFA 파트너십</small><span class="nh-co">NFA 파트너십 특별 프로모션</span><span class="nh-tx">NFA 체결·협의 지정 기업 및 계열사 한정 · E·GLC·GLE</span></span>
+        <span class="lb-go">프로모션 안내 보기 →</span>
       </a>
 
       <!-- 2번째: GLB EV 카드 -->
@@ -2352,7 +2351,7 @@
     .hub-card:hover .hub-card-btn{color:var(--t-deep)!important}
     .qt-ico{transition:transform .35s cubic-bezier(.3,1.6,.5,1),box-shadow .3s}
     .quick-tile:hover .qt-ico{transform:translateY(-3px) rotate(-6deg);box-shadow:0 0 0 1px rgba(var(--t-bright-rgb),.4),0 0 16px -2px rgba(var(--t-bright-rgb),.6)}
-    /* +7% 카드 */
+    /* NFA 카드 */
     .p2-c.nfa{border-color:rgba(var(--t-bright-rgb),.35)!important}
     .p2-c.nfa .big{background:linear-gradient(180deg,var(--t-bright),var(--t-deep))!important;-webkit-background-clip:text!important;background-clip:text!important;filter:drop-shadow(0 0 14px rgba(var(--t-bright-rgb),.4))}
     /* 배너: 빛이 지나감 + 네온 테두리 */
