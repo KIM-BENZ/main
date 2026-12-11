@@ -12,7 +12,7 @@
   var MENU = [
     { group: '이번 달 구매 조건', items: [
       { name: '이달의 프로모션', sub: '차종별 할인 · 최종가', url: MAIN + 'promotion.html' },
-      { name: 'NFA 파트너십 프로모션', sub: '12월 한시 · MBK-NFA 파트너십', url: MAIN + 'nfa.html' },
+      { name: 'NFA 파트너십 +7%', sub: '12월 한정 · NFA 지정 기업 대상', url: MAIN + 'nfa.html' },
       { name: '고잔가 리스', sub: '예상 월 납입금 · 매입보장가', url: MAIN + 'lease.html' },
       { name: '견적 시뮬레이션', sub: '할인 · 월 납입금 계산', url: MAIN + 'quote.html' },
       { name: '출고 웰컴 서비스', sub: '틴팅 · 블랙박스 · 기프트', url: MAIN + 'welcome.html' },
