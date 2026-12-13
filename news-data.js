@@ -7,6 +7,23 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2026-12-14', cat: '신차',
+    title: '독일 11월 전기차 등록 순위 — 전기 GLC 2위, 전기 CLA 4위',
+    points: [
+      '독일 연방자동차청(KBA) 집계로 11월 독일 전기차 신규 등록은 99,389대로, 1년 전(55,741대)보다 78.3% 늘었고 신차 중 비중은 38.0%였습니다.',
+      '모델별로는 테슬라 모델 Y(4,583대)에 이어 전기 GLC가 4,080대로 2위, 전기 CLA가 3,381대로 4위에 올랐습니다. 전기 GLB는 2,008대로 13위였습니다.',
+      '11월 독일에서 등록된 벤츠 순수 전기차는 11,564대로, 1~11월 누적은 64,662대입니다.',
+      'MBpassion 집계로 같은 달 벤츠 전체 신규 등록은 28,613대로 전년 같은 달보다 15.2% 늘었습니다.'
+    ],
+    local: '전기 GLC와 전기 CLA·전기 GLB는 국내에도 출시된 모델입니다. 실물 확인과 시승 상담은 포항전시장으로 문의해 주세요.',
+    img: 'images/news/20261214.jpg', imgFit: 'contain',
+    sources: [
+      { name: 'electrive 2026.12.7 (KBA 기준)', url: 'https://www.electrive.net/2026/12/07/fast-100-000-neue-elektroautos-in-deutschland-im-november/' },
+      { name: 'MBpassion 2026.12.7', url: 'https://mbpassion.de/2026/12/mercedes-elektroauto-neuzulassungen-stuttgarter-hersteller-liegt-im-november-fast-gleichauf-mit-vw/' }
+    ],
+    links: [{ name: '전기 GLC 안내', url: 'https://kim-benz.github.io/GLC_EV/' }, { name: '전기 CLA 안내', url: 'https://kim-benz.github.io/CLA/' }, { name: '시승·견적 문의', url: 'quote.html' }]
+  },
+  {
     date: '2026-12-13', cat: '관리 팁',
     title: '겨울 출근길 빙판길 주의보 — 결빙 사고 78%가 12월·1월에',
     points: [
