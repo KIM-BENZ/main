@@ -7,6 +7,22 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2026-12-14', cat: '기술',
+    title: '벤츠 DCAS 승인 — 목적지만 찍으면 도와주는 주행 보조, 테슬라 FSD와 비교',
+    points: [
+      '벤츠 MB.DRIVE ASSIST PRO가 독일 연방자동차청(KBA)에서 출발지부터 목적지까지 돕는 지점 간 주행 보조로 처음 승인을 받았습니다.',
+      'DCAS(유엔 규정 제171호)는 운전자가 지켜보는 레벨 2 주행 보조의 국제 안전 기준으로, 01은 고속도로, 02는 고속도로 밖까지 보조 범위를 넓혔습니다.',
+      '테슬라 FSD(감독형)와 같은 레벨 2이며 운전 책임은 운전자에게 있습니다. 벤츠는 카메라에 레이더·초음파 센서를 함께 씁니다.'
+    ],
+    local: '독일·미국은 2027년 도입 예정이고 국내 일정은 아직 미정입니다. 지금 벤츠의 주행 보조는 포항전시장 시승으로 경험하실 수 있습니다.',
+    img: 'images/news/20261214_dcas.jpg', imgFit: 'contain',
+    sources: [
+      { name: 'electrive 2026.11.23', url: 'https://electrive.com/2026/11/23/mercedes-receives-kba-approval-for-door-to-door-driving-assistant' },
+      { name: '지디넷코리아 2026.11.24', url: 'https://zdnet.co.kr/view?no=20261124133740' }
+    ],
+    links: [{ name: '블로그에서 자세히 보기', url: 'https://blog.naver.com/asuka2121/224515299465' }, { name: '시승·견적 문의', url: 'quote.html' }]
+  },
+  {
     date: '2026-12-14', cat: '신차',
     title: '독일 11월 전기차 등록 순위 — 전기 GLC 2위, 전기 CLA 4위',
     points: [
