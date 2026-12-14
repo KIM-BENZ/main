@@ -7,6 +7,23 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2026-12-15', cat: '국내',
+    title: '벤츠 윈터 라운지, 평창 모나 용평에 문 열어 — 2027년 2월 14일까지',
+    points: [
+      '메르세데스-벤츠 코리아가 12월 14일 강원 평창 모나 용평 스키리조트에 독일 산장 문화를 모티브로 한 고객 전용 \'윈터 라운지\'를 열었습니다. 2027년 2월 14일까지 매일 오전 11시~오후 6시 운영합니다.',
+      '벤츠 차량 키를 보여 주거나 \'메르세데스-벤츠 서클\' 앱으로 인증하면 들어갈 수 있고, 액세서리·컬렉션 숍과 보드게임·LP·식음료, 퍼퓸 오너먼트·엽서 만들기 DIY를 즐길 수 있습니다.',
+      '라운지에는 더 뉴 GLS와 더 뉴 V-클래스가, 발왕산 슬로프 정상에는 G-클래스가 전시됩니다. 12월 24·31일과 1~2월 토요일(1월 2일·2월 13일 제외) 칵테일 나이트, 12월 25일 가족 고객 산타 이벤트도 열립니다.'
+    ],
+    local: '라운지에 전시된 GLS·V-클래스가 궁금하시면 포항전시장에서 상담과 시승 문의를 하실 수 있습니다.',
+    img: 'images/news/20261215.jpg', imgFit: 'contain',
+    sources: [
+      { name: '오토뷰 2026.12.14', url: 'https://www.autoview.co.kr/ko-kr/articles/102914' },
+      { name: '모터그래프 2026.12.14', url: 'https://www.motorgraph.com/news/articleView.html?idxno=45143' },
+      { name: '데일리안 2026.12.14', url: 'https://www.dailian.co.kr/news/view/1726858/%EC%B0%A8-%ED%82%A4%EA%B0%80-%EC%9E%85%EC%9E%A5%EA%B6%8C%EB%B2%A4%EC%B8%A0-%EC%9A%A9%ED%8F%89-%EB%8F%85%EC%9D%BC%EC%8B%9D-%EA%B2%A8%EC%9A%B8-2026' }
+    ],
+    links: [{ name: 'GLE·GLS 자세히 보기', url: 'https://kim-benz.github.io/GLE_GLS/' }, { name: 'V-클래스 자세히 보기', url: 'https://kim-benz.github.io/V_CLASS/' }, { name: '시승·견적 문의', url: 'quote.html' }]
+  },
+  {
     date: '2026-12-14', cat: '기술',
     title: '벤츠 DCAS 승인 — 목적지만 찍으면 도와주는 주행 보조, 테슬라 FSD와 비교',
     points: [
