@@ -7,6 +7,24 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2026-12-16', cat: '국내',
+    title: '인천공항에 벤츠 에어포트 스튜디오 오픈 — 위치·라운지 입장 방법·Circle 등급',
+    points: [
+      '인천국제공항 제2여객터미널 출국장 동편(269번 게이트 근처)에 메르세데스-벤츠 에어포트 스튜디오가 문을 열었습니다. 출국심사와 보안검색을 마친 뒤 이용할 수 있습니다.',
+      '브랜드 전시 공간은 24시간 운영되며 현재 The all-new Electric GLC가 전시되어 있습니다. 고객 전용 라운지는 오전 9시~오후 9시 Mercedes-Benz Circle 멤버 전용으로, 휴식·업무 좌석과 웰니스 식음료를 제공합니다.',
+      '라운지는 현장에서 Circle 입장 티켓을 확인·사용하면 들어갈 수 있습니다. 티켓은 오팔라이트 화이트 등급 이상에게 등급별로 차등 제공되고 매년 1월 1일 갱신되며, 티켓을 추가로 쓰면 동반 입장도 가능합니다.',
+      'Circle 등급은 신차 구매 시 권장소비자가 기준 마일리지 5년 합산으로 정해집니다. 신차를 사서 앱에 차량을 등록하면 오팔라이트 화이트, 1.5억 원 이상 하이테크 실버, 3억 원 이상 칼라하리 골드, 6억 원 이상 나이트 블랙이며, 차량이 없는 회원은 프렌즈(혜택 없음)입니다.'
+    ],
+    local: '포항전시장에서도 전기 GLC를 직접 보고 시승하실 수 있습니다. 내 Circle 등급이나 앱 차량 등록이 궁금하시면 편하게 문의해 주세요.',
+    img: 'images/news/20261216-2.jpg', imgFit: 'contain',
+    sources: [
+      { name: '메르세데스-벤츠 코리아 에어포트 스튜디오', url: 'https://www.mercedes-benz.co.kr/passengercars/campaigns/airport-studio.html' },
+      { name: 'Mercedes-Benz Circle 앱 가이드 2026.5', url: 'https://mercedes-benz-financial.co.kr/wp-content/uploads/2026/05/Mercedes-Benz-Korea-CircleApp-Manual_V6_260515.pdf' },
+      { name: '전자신문 2026.5.15', url: 'https://www.etnews.com/20260515000221' }
+    ],
+    links: [{ name: '상담 문의', url: 'quote.html' }]
+  },
+  {
     date: '2026-12-16', cat: '관리 팁',
     title: '겨울 염화칼슘, 하부 세차로 부식 막기 — 언제·어떻게 씻을까',
     points: [
