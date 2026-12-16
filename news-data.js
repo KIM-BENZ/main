@@ -7,6 +7,24 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2026-12-17', cat: '신차',
+    title: '전기 AMG GLC 53 첫 공개 — 680마력·0→100km/h 3.3초, 800V 급속 충전',
+    points: [
+      '메르세데스-AMG가 12월 15일 전기 GLC의 고성능 모델인 AMG GLC 53 4MATIC을 공개했습니다. 일주일 전 나온 전기 AMG C 53에 이은 두 번째 전기 53 모델입니다.',
+      '앞뒤 차축에 전기모터를 하나씩 둔 AMG 퍼포먼스 4MATIC 사륜구동으로 최고출력 500kW(680마력)를 내고, 0→100km/h 가속은 3.3초입니다. AMGFORCE S+ 모드에서는 가상 변속감과 6기통 엔진 같은 사운드를 연출합니다.',
+      '94kWh 배터리와 800V 시스템을 쓰며, 최대 330kW 급속 충전으로 10→80%를 약 22분에 채웁니다. 주행거리는 WLTP 기준 600km 이상(벤츠 발표 예비 수치)입니다.',
+      '독일 시작가는 세금 포함 87,346유로로 공개됐습니다. 국내 출시 일정과 가격은 아직 정해지지 않았습니다.'
+    ],
+    local: '전기 AMG GLC 53의 국내 출시는 미정이지만, 같은 전기 GLC(일반 모델)는 포항전시장에서 지금 직접 보고 시승하실 수 있습니다.',
+    img: 'images/news/20261217.jpg', imgFit: 'contain',
+    sources: [
+      { name: 'electrive 2026.12.16', url: 'https://www.electrive.com/2026/12/16/electric-amg-glc-53-performance-suv-is-priced-at-e87346/' },
+      { name: 'Carscoops 2026.12.15', url: 'https://www.carscoops.com/2347174/electric-mercedes-amg-glc-53-debut/' },
+      { name: 'CarExpert 2026.12.15', url: 'https://www.carexpert.com.au/car-news/2027-mercedes-amg-glc53-electric-suvs-performance-variant-revealed' }
+    ],
+    links: [{ name: '전기 GLC 안내', url: 'https://kim-benz.github.io/GLC_EV/' }, { name: '상담 문의', url: 'quote.html' }]
+  },
+  {
     date: '2026-12-16', cat: '국내',
     title: '인천공항에 벤츠 에어포트 스튜디오 오픈 — 위치·라운지 입장 방법·Circle 등급',
     points: [
