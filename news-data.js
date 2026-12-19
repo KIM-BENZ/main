@@ -22,6 +22,23 @@ window.BENZ_NEWS = [
     links: [{ name: '이번 달 프로모션', url: 'promotion.html' }, { name: '상담 문의', url: 'quote.html' }]
   },
   {
+    date: '2026-12-19', cat: '안전',
+    title: '전기 밴 VLE, 유로 NCAP 별 5개 — 충돌 회피 91%로 새 기준 최고 점수',
+    points: [
+      '유로 NCAP이 12월 9일 발표한 결과에서 메르세데스-벤츠의 순수 전기 밴 VLE가 종합 별 5개를 받았습니다. 시험 차량은 VLE 300 후륜구동 모델입니다.',
+      '단계별 점수는 안전 운전 77%, 충돌 회피 91%, 충돌 보호 91%, 사고 후 안전 95%입니다. 충돌 회피 91%는 2026년 이 항목이 새로 도입된 뒤 가장 높은 점수라고 유로 NCAP이 밝혔습니다.',
+      '올해 처음 생긴 주행 보조 평가에서도 최고 등급인 \'Very Good\'을 받았습니다. 벤츠 발표 기준으로 충돌 회피 15개 시험 상황 가운데 12개에서 90%를 넘겼고, 새 기준으로 시험한 첫 순수 전기 벤츠입니다.'
+    ],
+    local: 'VLE의 국내 도입 시기와 가격은 아직 정해지지 않았습니다. 지금 국내에서 판매 중인 V-클래스는 포항전시장에서 상담과 시승을 안내해 드립니다.',
+    img: 'images/news/20261219-2.jpg', imgFit: 'contain', imgCap: '사진: Euro NCAP',
+    sources: [
+      { name: 'Euro NCAP 2026.12.9', url: 'https://news.euroncap.com/all-brands/new-mercedes-vle-achieves-highest-score-ever-in-crash-avoidance-tests/s/e0309ebe-0b8e-435b-9ce2-7b7346d30f00' },
+      { name: 'EVXL(벤츠 보도자료) 2026.12.11', url: 'https://evxl.co/2026/12/11/mercedes-vle-euro-ncap-five-stars/' },
+      { name: 'autoevolution 2026.12.15', url: 'https://www.autoevolution.com/news/new-mercedes-vle-full-electric-minivan-outscores-every-vehicle-in-euro-ncap-s-crash-avoidance-tests-279934.html' }
+    ],
+    links: [{ name: 'V-클래스 안내', url: 'https://kim-benz.github.io/V_CLASS/' }, { name: '상담 문의', url: 'quote.html' }]
+  },
+  {
     date: '2026-12-18', cat: '신차',
     title: 'AMG G 63 다크 나이트 에디션 국내 출시 — 국내 첫 투톤 G-클래스, 3억 2,730만 원',
     points: [
