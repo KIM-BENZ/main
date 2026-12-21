@@ -15,7 +15,7 @@ window.BENZ_NEWS = [
       '플라스틱 스크레이퍼나 부드러운 솔로 가장자리부터 밀어내고, 옆유리·전조등까지 비운 뒤 출발합니다. 전날 밤 앞유리 덮개를 씌우거나 와이퍼를 세워 두면 아침이 수월하고(출발 전 와이퍼는 원위치), 워셔액은 겨울용인지 확인해 두는 것이 좋습니다.'
     ],
     local: '차종별 성에 제거 버튼 위치나 워셔액·와이퍼 점검이 궁금하시면 포항전시장으로 편하게 문의해 주세요.',
-    img: 'images/news/20261221.jpg', imgFit: 'contain',
+    img: 'images/news/20261221.jpg', imgFit: 'contain', imgCap: '사진: Pexels · Osama Muslih',
     sources: [
       { name: '위키트리 2026.11.15', url: 'https://www.wikitree.co.kr/articles/1174812' },
       { name: 'GQ KOREA 2025.12.27', url: 'https://www.gqkorea.co.kr/2025/12/27/%ea%b2%a8%ec%9a%b8%ec%b2%a0-%ec%9a%b4%ec%a0%84%ed%95%a0-%eb%95%8c-%ec%9d%b4%ea%b2%83%eb%a7%8c%ec%9d%80-%ed%94%bc%ed%95%a0-%ea%b2%83-%ec%b6%94%ec%9a%b4-%eb%82%a0-%ec%9a%b4%ec%a0%84/' }
