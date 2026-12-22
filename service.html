@@ -16,13 +16,13 @@
   <link rel="apple-touch-icon" href="https://kim-benz.github.io/apple-touch-icon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>벤츠 보증기간·긴급출동·고객 케어 서비스 | 포항 벤츠 김석현 과장</title>
-  <meta name="description" content="메르세데스-벤츠 차종별 보증기간, 24시간 긴급출동, 픽업&amp;딜리버리, 인천공항 서비스 혜택을 안내합니다. 포항전시장 김석현 과장.">
+  <meta name="description" content="메르세데스-벤츠 차종별 보증기간, 24시간 긴급출동, 픽업&amp;딜리버리, 티맵·디지털 서비스 무료 기간, 인천·김포공항 에어포트 서비스를 안내합니다. 포항전시장 김석현 과장.">
   <link rel="canonical" href="https://kim-benz.github.io/main/service.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="메르세데스-벤츠 포항전시장 김석현 과장">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:title" content="벤츠 보증 &amp; 고객 프리미엄 케어 서비스 | 포항전시장 김석현 과장">
-  <meta property="og:description" content="차종별 보증기간, 24시간 긴급출동, 픽업&amp;딜리버리, 공항 서비스 혜택을 확인하세요.">
+  <meta property="og:description" content="차종별 보증기간, 24시간 긴급출동, 픽업&amp;딜리버리, 디지털 서비스 무료 기간, 공항 서비스 혜택을 확인하세요.">
   <meta property="og:url" content="https://kim-benz.github.io/main/service.html">
   <meta property="og:image" content="https://kim-benz.github.io/main/images/hero-main.jpg">
   <style>
@@ -143,6 +143,27 @@
     }
     .airport-panel .info-card:hover { transform: none; border-color: var(--mb-border); }
 
+    /* 디지털 서비스 · 에어포트 요금 */
+    .period-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.8rem; }
+    .period-item { background: var(--mb-card-bg); border: 1px solid var(--mb-border); border-radius: 8px; padding: 1.2rem 1rem; text-align: center; }
+    .period-item.main { border-color: var(--mb-accent); background: rgba(0, 173, 239, 0.1); }
+    .period-item b { display: block; font-size: 1.9rem; font-weight: 800; line-height: 1.2; color: var(--mb-accent); }
+    .period-item span { display: block; font-weight: 700; font-size: 0.95rem; margin-top: 0.3rem; }
+    .period-item small { display: block; font-size: 0.8rem; color: var(--mb-silver); }
+    .period-label { font-size: 1rem; font-weight: 700; margin-bottom: 0.8rem; }
+    .period-label em { font-style: normal; font-weight: 400; font-size: 0.82rem; color: var(--mb-silver); margin-left: 0.4rem; }
+    .fee-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem; margin-bottom: 1rem; }
+    .fee-grid .period-item b { font-size: 1.35rem; }
+    .panel-gap { margin-top: 1rem; }
+    .text-link { color: var(--mb-accent); font-size: 0.88rem; font-weight: 600; text-decoration: none; display: inline-block; margin-top: 0.8rem; }
+    .text-link:hover { text-decoration: underline; }
+    @media (max-width: 640px) {
+      .period-grid { grid-template-columns: repeat(2, 1fr); }
+      .fee-grid { grid-template-columns: 1fr; }
+      .airport-panel { padding: 1rem; }
+      .period-label em { display: block; margin-left: 0; }
+    }
+
     /* CTA */
     .cta-btn {
       display: block; text-align: center; background: var(--mb-accent); color: #fff;
@@ -182,6 +203,7 @@
     <div class="hero-links">
       <a href="#warranty">🛡️ 보증서비스</a>
       <a href="#care">🚗 프리미엄 케어</a>
+      <a href="#digital">📱 디지털 서비스</a>
       <a href="#airport">✈️ Airport 서비스</a>
     </div>
   </section>
@@ -299,28 +321,86 @@
       </div>
     </section>
 
-    <!-- 3. Airport 서비스 -->
+    <!-- 3. 디지털 서비스 -->
+    <section class="section-block" id="digital">
+      <div class="section-title-wrap">
+        <span class="section-tag">Digital Service</span>
+        <h3 class="section-title">티맵 · 디지털 서비스 무료 기간</h3>
+      </div>
+      <div class="airport-panel">
+        <p class="period-label">MB.OS 신형 차량 <em>신형 S클래스 · 전기 CLA · 전기 GLC 등 / 현재 안내 기준</em></p>
+        <div class="period-grid">
+          <div class="period-item main"><b>7년</b><span>티맵 내비게이션</span></div>
+          <div class="period-item"><b>3년</b><span>엔터테인먼트</span><small>TV · 음악</small></div>
+          <div class="period-item"><b>3년</b><span>가드 360°</span><small>도난 · 손상 알림</small></div>
+          <div class="period-item"><b>2년</b><span>스탠다드</span><small>원격 기능 등</small></div>
+        </div>
+        <div class="info-grid panel-gap">
+          <div class="info-card">
+            <h4>그 외 차량 · 연장 방법</h4>
+            <ul>
+              <li><strong>기본 안내:</strong> 신차 구입일부터 36개월</li>
+              <li><strong>만료 2주 전</strong>에 알림이 옵니다</li>
+              <li><strong>만료 30일 전부터</strong> 벤츠 스토어에서 필요한 것만 골라 연장</li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h4>출고하면 바로 하세요</h4>
+            <ul>
+              <li>Mercedes-Benz 앱 설치 · 가입</li>
+              <li>내 차 연결 (차량등록증 · 신분증 필요)</li>
+              <li><strong>최초 등록 후 1년 이내</strong> 서비스 활성화</li>
+              <li>앱의 '디지털 서비스 관리'에서 만료일 확인</li>
+            </ul>
+          </div>
+        </div>
+        <p class="notice-text">* 제공 기간은 차종 · 연식 · 사양에 따라 다를 수 있습니다. 정확한 만료일은 벤츠 앱에서 확인해 주세요. (2026년 12월 기준)</p>
+      </div>
+    </section>
+
+    <!-- 4. Airport 서비스 -->
     <section class="section-block" id="airport">
       <div class="section-title-wrap">
         <span class="section-tag">Airport</span>
-        <h3 class="section-title">Airport 서비스 (인천공항 이용고객)</h3>
+        <h3 class="section-title">Airport 서비스 (인천 · 김포공항)</h3>
       </div>
       <div class="airport-panel">
-        <div class="info-card wide">
-          <p class="target"><strong>대상 조건:</strong> 보증기간 내 전 차종 (23년 11월 이후 출고 고객 대상)</p>
-          <ul>
-            <li>1) 무료 셔틀버스 및 발렛 서비스 제공</li>
-            <li>2) 안심 주차 (실내 주차)</li>
-            <li>3) 차량 정기점검 및 소모품 교환 (주기 도래 시)</li>
-            <li>4) 차량 클리닝 서비스</li>
-            <li>5) 전기차 충전 서비스 (유료)</li>
-          </ul>
-          <p class="notice-text" style="margin-top:1rem;">
-            * 보증기간 내 3회 이용 가능 (전기차는 횟수 제한 없음)<br>
-            * 주차비용: 77,000원 (4박 5일 기준) / 6일째부터 11,000원/일 추가<br>
-            * 전기차 모델은 주차비용 50% 할인 적용 (사전 예약제)
-          </p>
+        <p class="period-label">주차 요금 <em>셔틀 · 발렛은 무료 / VAT 포함, 매일 0시 기준</em></p>
+        <div class="fee-grid">
+          <div class="period-item main"><b>77,000원</b><span>인천공항 4박 5일</span><small>6일째부터 하루 11,000원 추가</small></div>
+          <div class="period-item main"><b>하루 8,800원</b><span>김포공항 5일까지</span><small>6일째부터 하루 11,000원 추가</small></div>
+          <div class="period-item"><b>50% 할인</b><span>순수 전기차</span><small>이용 횟수 제한 없음</small></div>
         </div>
+        <div class="info-grid">
+          <div class="info-card">
+            <h4>대상 · 이용 내용</h4>
+            <ul>
+              <li><strong>대상:</strong> 2023년 11월 1일 이후 신차 구매 고객, 보증기간(3년 또는 10만km) 내 3회</li>
+              <li><strong>기본:</strong> 무료 셔틀 · 발렛, 100% 실내 주차, 실내 간단 청소</li>
+              <li><strong>점검:</strong> 서비스 A · B 시기면 정기점검과 소모품 교환</li>
+              <li><strong>인천공항만:</strong> 실외 자동세차, 전기차 충전(유료)</li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h4>예약 방법</h4>
+            <ul>
+              <li><strong>전화:</strong> 080-001-1886 → 4번</li>
+              <li><strong>기간:</strong> 최대 2개월 전 ~ <strong>최소 2주 전</strong></li>
+              <li>점검 · 청소 · 충전은 예약할 때 미리 선택</li>
+              <li><strong>운영:</strong> 연중무휴 04:00~24:00</li>
+            </ul>
+            <a class="text-link" href="https://blog.naver.com/asuka2121/224526079556" target="_blank" rel="noopener">이용 순서와 후기 자세히 보기 →</a>
+          </div>
+        </div>
+        <div class="info-card wide panel-gap">
+          <h4>인천공항 벤츠 라운지 (에어포트 스튜디오)</h4>
+          <ul>
+            <li>제2여객터미널 출국장 면세구역 269번 게이트 근처</li>
+            <li>차량 전시 공간은 누구나, 라운지는 '메르세데스-벤츠 서클' 회원 전용 (매일 09~21시)</li>
+          </ul>
+          <a class="text-link" href="https://blog.naver.com/asuka2121/224519850634" target="_blank" rel="noopener">라운지 위치와 이용 방법 보기 →</a>
+        </div>
+        <p class="notice-text">* 예약제로 운영되며 이용자가 많으면 일찍 마감될 수 있습니다. 요금과 조건은 변경될 수 있습니다. (2026년 12월 기준)</p>
       </div>
     </section>
 
