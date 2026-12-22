@@ -7,6 +7,24 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2026-12-23', cat: '국내',
+    title: '2027 대한민국 올해의 차 후보에 벤츠 5개 모델 — CLA·V-클래스·GLS 63·GT 43·S-클래스',
+    points: [
+      '한국자동차전문기자협회가 뽑는 \'2027 대한민국 올해의 차\' 12개 부문 가운데 5개 부문에 벤츠 모델이 후보로 올랐습니다. 세단 CLA, MPV V-클래스, 럭셔리카 AMG GLS 63 4MATIC+, 퍼포먼스 AMG GT 43, 진화 S-클래스입니다.',
+      '2차 실차 평가는 12월 21~22일 일정으로 강원도 횡성 e-모빌리티 캠퍼스에서 열렸습니다. 전문기자 31명이 후보 차량 38대로 슬라럼·경사로·자동주차·긴급제동·주행 보조 기능을 살펴보고 일반도로도 달리는 방식입니다.',
+      '아직은 후보 단계이며 수상 결과는 발표 전입니다. 실차 평가를 거쳐 부문별 수상차를 정하고, 그 가운데 \'올해의 차\'를 선정합니다.'
+    ],
+    local: '후보에 오른 차종의 전시·시승 가능 여부는 포항전시장으로 문의해 주시면 확인해 안내해 드립니다.',
+    img: 'images/news/20261223.jpg', imgFit: 'contain',
+    sources: [
+      { name: '지피코리아 2026.12.21', url: 'https://www.gpkorea.com/news/articleView.html?idxno=149852' },
+      { name: '강원도민일보 2026.12.21', url: 'https://www.kado.net/news/articleView.html?idxno=2092815' },
+      { name: '스포츠경향 2026.12.16', url: 'https://sports.khan.co.kr/article/202612161541003/' },
+      { name: 'M포스트 2026.12.10', url: 'https://www.mobilitypost.co.kr/news/articleView.html?idxno=4907' }
+    ],
+    links: [{ name: 'CLA 안내', url: 'https://kim-benz.github.io/CLA/' }, { name: 'V-클래스 안내', url: 'https://kim-benz.github.io/V_CLASS/' }, { name: 'S-클래스 안내', url: 'https://kim-benz.github.io/S-CLASS/' }, { name: '상담 문의', url: 'quote.html' }]
+  },
+  {
     date: '2026-12-22', cat: '관리 팁',
     title: '연말연시 장거리 운전 전 5분 점검 — 타이어 공기압·배터리·냉각수·등화부터',
     points: [
