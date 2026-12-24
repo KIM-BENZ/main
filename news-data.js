@@ -7,6 +7,24 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2026-12-25', cat: '브랜드',
+    title: '산타가 썰매 대신 전기 CLA를 탔다 — 벤츠 × 코카콜라 140주년 연말 캠페인',
+    points: [
+      '벤츠와 코카콜라가 나란히 맞은 140주년을 기념해 연말 캠페인을 함께 선보였습니다. 30초 영상에서 배달을 마친 산타가 썰매를 두고 새 전기 CLA로 눈 덮인 길을 달리며 유리병 코카콜라를 즐깁니다.',
+      '두 브랜드의 출발점은 모두 1886년입니다. 카를 벤츠가 자동차 특허를 낸 해에 코카콜라도 미국 애틀랜타에서 처음 판매됐습니다.',
+      '영상 속 차는 2027년형 전기 CLA 350 4MATIC입니다. 국내에서는 전기 CLA 200과 CLA 250+가 판매 중이며, 국내 인증 1회 충전 주행거리는 각각 342km와 474km입니다.'
+    ],
+    local: '전기 CLA의 트림별 차이와 전시·시승 가능 여부는 포항전시장으로 문의해 주시면 확인해 안내해 드립니다.',
+    img: 'images/news/20261225.jpg', imgFit: 'contain',
+    sources: [
+      { name: '벤츠 미국 보도자료 2026.12.14', url: 'https://media.mbusa.com/news/mercedes-benz-and-coca-cola-celebrate-140-year-milestones-with-global-holiday-campaign' },
+      { name: '벤츠 글로벌 보도자료 2026.12.15 (Auto Press Hub)', url: 'https://autopresshub.co.uk/news/mercedes-benz/mercedes-benz-and-coca-cola-celebrate-140-year-milestones-with-global-holiday-ca' },
+      { name: '캠페인 인사이트 2026.12.17', url: 'https://www.campaigninsight.co.kr/news/articleView.html?idxno=7924' },
+      { name: 'M포스트 2026.10.19', url: 'https://www.mobilitypost.co.kr/news/articleView.html?idxno=4557' }
+    ],
+    links: [{ name: '전기 CLA 안내', url: 'https://kim-benz.github.io/CLA/' }, { name: '상담 문의', url: 'quote.html' }]
+  },
+  {
     date: '2026-12-24', cat: '관리 팁',
     title: '벤츠 스마트키가 반응이 없다면 — 문 열기부터 비상 시동까지 3단계',
     points: [
