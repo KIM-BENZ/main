@@ -7,23 +7,21 @@
 */
 window.BENZ_NEWS = [
   {
-    date: '2026-12-24', cat: '국내',
-    title: '2027년 전기차 세금 감면 축소 — 개별소비세 한도 300만→200만 원, 취득세는 국회 심의 중',
+    date: '2026-12-24', cat: '관리 팁',
+    title: '벤츠 스마트키가 반응이 없다면 — 문 열기부터 비상 시동까지 3단계',
     points: [
-      '전기차 개별소비세 감면 한도가 올해 최대 300만 원에서 2027년 200만 원, 2028년 100만 원으로 줄고 2028년 말 끝납니다. 교육세·부가세까지 더하면 2027년 세금 부담은 올해보다 최대 약 143만 원 늘어납니다. 12월 2일 국회 본회의를 통과했고 15일 국무회의에서 공포안이 의결됐습니다.',
-      '취득세는 아직 확정 전입니다. 감면 한도를 140만 원에서 2027년 90만 원, 2028·2029년 70만 원으로 낮추는 개정안이 12월 21일 국회 행정안전위원회와 법제사법위원회를 통과했고, 본회의 표결만 남아 있습니다(12월 23일 보도 기준).',
-      '개별소비세는 계약일이 아니라 보세구역 반출일이 기준입니다. 이미 통관을 마친 재고차·전시차는 내년 1월에 등록해도 올해 감면 기준이 적용됩니다. 전기차 보조금 세부 기준은 내년 초 지침으로 확정될 예정입니다.'
+      '먼저 키 버튼을 누르고 키의 작은 램프를 확인합니다. 잠깐 켜지면 정상이고, 켜지지 않으면 키 배터리가 약하거나 방전된 상태입니다. 휴대전화나 금속 물건과 함께 있으면 신호가 방해받을 수 있으니 떨어뜨려 놓고 다시 눌러 보세요.',
+      '문은 스마트키 안에 든 금속 비상키로 엽니다. 해제 버튼을 눌러 비상키를 빼고 운전석 손잡이의 열쇠 구멍에 넣어 돌립니다. 이때 도난 경보가 울릴 수 있으며, 덮개를 여는 방법은 차종마다 다릅니다.',
+      '시동이 걸리지 않고 키를 표시된 자리에 두라는 안내가 뜨면, 열쇠고리에서 키만 빼서 그 자리에 놓고 브레이크를 밟은 뒤 시동 버튼을 누릅니다. 키를 놓는 위치와 방법은 차종·연식에 따라 다르니 내 차 취급설명서를 확인하세요.'
     ],
-    local: '전기 CLA·GLC·GLB의 재고와 통관 여부, 차량별 세금 적용 기준은 포항전시장으로 문의해 주시면 확인해 안내해 드립니다.',
-    img: 'images/news/20261224.jpg', imgFit: 'contain',
+    local: '내 차의 비상키 사용법이나 키를 놓는 위치가 궁금하시면 포항전시장으로 편하게 문의해 주세요.',
+    img: 'images/news/20261224-2.jpg', imgFit: 'contain',
     sources: [
-      { name: '이뉴스투데이 2026.12.21', url: 'https://enewstoday.co.kr/news/articleView.html?idxno=2506800' },
-      { name: '이투데이 2026.12.21', url: 'https://www.etoday.co.kr/news/view/2663528' },
-      { name: '아이뉴스24 2026.12.21', url: 'https://m.inews24.com/v/9990461' },
-      { name: '뉴시스 2026.12.21', url: 'https://www.newstong.co.kr/view3.aspx?seq=14897491' },
-      { name: '뉴스핌 2026.12.23', url: 'https://www.newspim.com/news/view/20261223001061' }
+      { name: '벤츠 E-클래스 취급설명서 2022.7', url: 'https://static.oneweb.mercedes-benz.com/css-oom-assets/en-qa/pdf/mercedes-e-class-saloon-2022-july-w213-mbux-owners-manual-1.pdf' },
+      { name: '벤츠 C-클래스 취급설명서 2018', url: 'https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2018/operators/MY18_C-Class_Sedan_Operator.pdf' },
+      { name: 'E-클래스 2023 설명서 (Auto User Guide)', url: 'https://www.autouserguide.com/mercedes-benz/e-class/mercedes-benz-e-class-sedan-2023-driving-user-manual/' }
     ],
-    links: [{ name: '전기 CLA 안내', url: 'https://kim-benz.github.io/CLA/' }, { name: '전기 GLC 안내', url: 'https://kim-benz.github.io/GLC_EV/' }, { name: '전기 GLB 안내', url: 'https://kim-benz.github.io/GLB_EV/' }, { name: '상담 문의', url: 'quote.html' }]
+    links: [{ name: '서비스 안내', url: 'service.html' }, { name: '상담 문의', url: 'quote.html' }]
   },
   {
     date: '2026-12-23', cat: '국내',
