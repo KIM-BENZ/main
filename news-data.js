@@ -11,7 +11,7 @@ window.BENZ_NEWS = [
     title: '벤츠 스마트키가 반응이 없다면 — 문 열기부터 비상 시동까지 3단계',
     points: [
       '먼저 키 버튼을 누르고 키의 작은 램프를 확인합니다. 잠깐 켜지면 정상이고, 켜지지 않으면 키 배터리가 약하거나 방전된 상태입니다. 휴대전화나 금속 물건과 함께 있으면 신호가 방해받을 수 있으니 떨어뜨려 놓고 다시 눌러 보세요.',
-      '문은 스마트키 안에 든 금속 비상키로 엽니다. 해제 버튼을 눌러 비상키를 빼고 운전석 손잡이의 열쇠 구멍에 넣어 돌립니다. 이때 도난 경보가 울릴 수 있으며, 덮개를 여는 방법은 차종마다 다릅니다.',
+      '문은 스마트키 안에 든 금속 비상키로 엽니다. 해제 버튼을 눌러 비상키를 빼고 운전석 손잡이의 열쇠 구멍에 넣어 돌립니다. 손잡이가 차체 안으로 들어가 있는 플러시 도어는 손잡이를 먼저 꺼낸 뒤 비상키를 넣어야 합니다. 문을 열 때 도난 경보가 울릴 수 있습니다.',
       '시동이 걸리지 않고 키를 표시된 자리에 두라는 안내가 뜨면, 열쇠고리에서 키만 빼서 그 자리에 놓고 브레이크를 밟은 뒤 시동 버튼을 누릅니다. 키를 놓는 위치와 방법은 차종·연식에 따라 다르니 내 차 취급설명서를 확인하세요.'
     ],
     local: '내 차의 비상키 사용법이나 키를 놓는 위치가 궁금하시면 포항전시장으로 편하게 문의해 주세요.',
@@ -19,6 +19,7 @@ window.BENZ_NEWS = [
     sources: [
       { name: '벤츠 E-클래스 취급설명서 2022.7', url: 'https://static.oneweb.mercedes-benz.com/css-oom-assets/en-qa/pdf/mercedes-e-class-saloon-2022-july-w213-mbux-owners-manual-1.pdf' },
       { name: '벤츠 C-클래스 취급설명서 2018', url: 'https://www.mbusa.com/content/dam/mb-nafta/us/owners/manuals/2018/operators/MY18_C-Class_Sedan_Operator.pdf' },
+      { name: 'S-클래스 2023 도어 설명서 (Auto User Guide)', url: 'https://www.autouserguide.com/mercedes-benz/s-class-mercedes-benz/mercedes-benz-s-class-sedan-2023-doors-user-manual/' },
       { name: 'E-클래스 2023 설명서 (Auto User Guide)', url: 'https://www.autouserguide.com/mercedes-benz/e-class/mercedes-benz-e-class-sedan-2023-driving-user-manual/' }
     ],
     links: [{ name: '서비스 안내', url: 'service.html' }, { name: '상담 문의', url: 'quote.html' }]
