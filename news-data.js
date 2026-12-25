@@ -7,6 +7,24 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2026-12-26', cat: '국내',
+    title: '영하 7도에도 얼마나 갈까 — 전기 GLC 395km, CLA 250+ 374km 저온 인증 비교',
+    points: [
+      '국내 인증 저온 복합 주행거리는 전기 GLC 300 4MATIC이 395km, CLA 250+가 374km, CLA 200이 263km입니다. 상온 복합(448km·474km·342km)과 비교하면 각각 88.2%, 78.9%, 76.9% 수준입니다.',
+      '저온 주행거리는 영하 7도에서 히터를 최대로 켠 조건으로 잽니다. 실내 난방에 배터리 전력을 쓰기 때문에 상온보다 짧게 나옵니다. GLC 300 4MATIC과 CLA 250+에는 구동장치·배터리·외부 공기의 열을 난방에 쓰는 히트펌프가 들어갑니다.',
+      '줄어드는 폭은 도심에서 더 큽니다. GLC는 도심 467km→378km, 고속 424km→415km이고, CLA 250+는 도심 488km→324km, 고속 458km→434km입니다. 인증값이므로 실제 거리는 기온·난방·운전 습관에 따라 달라집니다.'
+    ],
+    local: '출퇴근 거리와 충전 환경에 맞는 전기차가 궁금하시면 포항전시장으로 문의해 주세요. 전시·시승 가능 여부도 확인해 안내해 드립니다.',
+    img: 'images/news/20261226.jpg', imgFit: 'contain',
+    sources: [
+      { name: '메트로신문 2026.9.27', url: 'https://www.metroseoul.co.kr/article/20260927500198' },
+      { name: '모빌리티그라운드 2026.9.29 (GLC)', url: 'https://mobilityground.com/news/%EC%A0%80%EC%98%A8-%EA%B0%90%EC%86%8C-53km%EB%BF%90-%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD-glc%EA%B0%80-%EA%B2%A8%EC%9A%B8-%EC%A0%84%EA%B8%B0-suv-%EA%B8%B0%EC%A4%80%EC%9D%84-%EB%8B%A4%EC%8B%9C/' },
+      { name: '블로터 2026.9.29', url: 'https://www.bloter.net/news/articleView.html?idxno=674606' },
+      { name: '아주경제 2024.2.3 (저온 측정 조건)', url: 'https://www.ajunews.com/view/20240123165601279' }
+    ],
+    links: [{ name: '전기 GLC 안내', url: 'https://kim-benz.github.io/GLC_EV/' }, { name: '전기 CLA 안내', url: 'https://kim-benz.github.io/CLA/' }, { name: '상담 문의', url: 'quote.html' }]
+  },
+  {
     date: '2026-12-25', cat: '브랜드',
     title: '산타가 썰매 대신 전기 CLA를 탔다 — 벤츠 × 코카콜라 140주년 연말 캠페인',
     points: [
