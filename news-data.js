@@ -7,6 +7,25 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2026-12-27', cat: '브랜드',
+    title: 'M-클래스에서 GLE로, 2027년이면 30년 — 벤츠가 꼽은 새해 기념일',
+    points: [
+      '벤츠가 2027년에 맞는 주요 기념일을 12월 17일 발표했습니다. 1997년 5월 21일 미국 터스컬루사에서 공장 개소와 함께 공개된 M-클래스가 30주년을 맞습니다. 이 차는 2015년 부분변경 때 GLE로 이름이 바뀌었습니다.',
+      '사고 위험을 감지하면 안전벨트를 미리 조이는 등 탑승자 보호를 준비하는 프리세이프(PRE-SAFE)도 25주년입니다. 2002년 가을 S-클래스와 CL-클래스 부분변경 모델에서 처음 선보였습니다.',
+      'A-클래스는 데뷔 30년(1997년 3월), E-클래스 W211은 25년(2002년 1월), C-클래스 W204는 20년(2007년 1월)이 됩니다.'
+    ],
+    local: 'M-클래스의 뒤를 잇는 GLE는 올해 11월 부분변경 모델이 국내에 출시됐습니다. 전시·시승 가능 여부는 포항전시장으로 문의해 주시면 확인해 안내해 드립니다.',
+    img: 'images/news/20261227.jpg', imgFit: 'contain',
+    sources: [
+      { name: '벤츠 미디어 2026.12.17 (2027년 기념일)', url: 'https://media.mercedes-benz.com/article/36f4930d-c54d-4abf-9ef8-7abf00953bc3' },
+      { name: '벤츠 미디어 2026.12.16 (E-클래스 W211)', url: 'https://media.mercedes-benz.com/article/38b5cae8-1c4e-447f-a728-f011ccf84df3' },
+      { name: '오토모티브월드 2017.5.9', url: 'https://www.automotiveworld.com/news/20-years-luxury-suv-mercedes-benz-roader-day-day-driving-adventure/' },
+      { name: '유로 NCAP 2010 (PRE-SAFE)', url: 'https://cdn.euroncap.com/media/2067/2010-mercedes-benz-pre-safe.pdf' },
+      { name: '지디넷코리아 2026.11.16', url: 'https://zdnet.co.kr/view/?no=20261116143259' }
+    ],
+    links: [{ name: 'GLE·GLS 안내', url: 'https://kim-benz.github.io/GLE_GLS/' }, { name: '상담 문의', url: 'quote.html' }]
+  },
+  {
     date: '2026-12-26', cat: '국내',
     title: '영하 7도에도 얼마나 갈까 — 전기 GLC 395km, CLA 250+ 374km 저온 인증 비교',
     points: [
