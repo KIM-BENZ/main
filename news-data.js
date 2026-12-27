@@ -7,6 +7,24 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2026-12-28', cat: '기술',
+    title: '충전 카드도 앱도 없이, 꽂으면 충전 — 벤츠 플러그 앤 차지 2027년 1분기 도입 목표',
+    points: [
+      '벤츠 코리아가 케이블만 연결하면 인증과 충전, 결제가 차례로 자동 처리되는 플러그 앤 차지(PnC)를 2027년 1분기 국내에 도입할 계획입니다. 지난 10월 1일에는 정부 시연 행사에서 전기 CLA로 기술을 선보였습니다.',
+      '처음 한 번 회원 가입, 결제수단 등록, 차량 인증서 설치를 마치면 다음부터는 카드 태그나 앱 실행이 필요 없습니다. 전기 CLA·GLC 등 신규 전기차가 대상이며, 실제 이용 시점은 모델과 연식에 따라 다를 수 있습니다.',
+      '2026년식 순수전기차 구매 고객에게는 MB.CHARGE Public PLUS 요금제를 최대 1년 무상 제공합니다. GS차지비와 로밍 파트너 충전소에서 월 400kWh까지 1kWh당 완속 199원, 급속 299원이 적용됩니다.'
+    ],
+    local: '전기 CLA와 GLC는 10월 국내에 출시됐습니다. 충전 요금제 적용 조건과 전시·시승 가능 여부는 포항전시장으로 문의해 주시면 확인해 안내해 드립니다.',
+    img: 'images/news/20261228.jpg', imgFit: 'contain',
+    sources: [
+      { name: '뉴데일리 2026.12.22', url: 'https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250047.html' },
+      { name: '디지털데일리 2026.10.2', url: 'https://www.ddaily.co.kr/page/view/2026100210511950588' },
+      { name: '지피코리아 2026.10.2', url: 'https://www.gpkorea.com/news/articleView.html?idxno=147255' },
+      { name: 'GS차지비 MB.CHARGE 요금 안내 (2026.8 기준)', url: 'https://mbcharge.gschargev.co.kr/' }
+    ],
+    links: [{ name: '전기 CLA 안내', url: 'https://kim-benz.github.io/CLA/' }, { name: '전기 GLC 안내', url: 'https://kim-benz.github.io/GLC_EV/' }, { name: '상담 문의', url: 'quote.html' }]
+  },
+  {
     date: '2026-12-27', cat: '브랜드',
     title: 'M-클래스에서 GLE로, 2027년이면 30년 — 벤츠가 꼽은 새해 기념일',
     points: [
