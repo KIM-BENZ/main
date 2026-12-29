@@ -7,6 +7,23 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2026-12-30', cat: '신차',
+    title: '전기 C-클래스, 겨울 시승에서 계산상 약 510km — 국내는 2027년 상반기 판매 전망',
+    points: [
+      '독일 전기차 매체 electrive가 전기 C 400 4MATIC을 0~10℃ 날씨에 겨울용 타이어로 2주 동안 시승했습니다. 차량에 표시된 평균 전비는 100km당 18.3kWh였고, 94kWh 배터리로 계산하면 한 번 충전에 약 510km입니다.',
+      '고속도로를 빠르게 달리면 약 490km, 더 속도를 내면 약 430km로 줄었습니다. 모두 표시 전비로 나눈 계산값이며, 유럽 인증(WLTP) 주행거리는 594~762km입니다.',
+      '800V 급속충전으로 10%에서 80%까지 22분이 걸려 벤츠가 밝힌 시간과 같았습니다. 벤츠 발표 기준으로 10분 충전에 최대 325km(WLTP)를 더 달릴 수 있습니다.'
+    ],
+    local: '국내에서는 2027년 상반기 중 판매가 시작될 것으로 보도됐고, 가격과 국내 인증 주행거리는 아직 정해지지 않았습니다. 지금은 전기 CLA와 전기 GLC를 포항전시장에서 상담하실 수 있습니다.',
+    img: 'images/news/20261230.jpg', imgFit: 'contain',
+    sources: [
+      { name: 'electrive 2026.12.29', url: 'https://electrive.com/2026/12/29/electric-mercedes-c-class-review-510-kilometre-range-in-winter' },
+      { name: '한국아이닷컴 2026.12.29', url: 'https://www.hankooki.com/news/articleView.html?idxno=351763' },
+      { name: '벤츠 미디어 2026.5.6', url: 'https://media.mercedes-benz.com/en/article/7c3224df-0fd6-49bf-92fd-b6b7dbd0a5dd' }
+    ],
+    links: [{ name: '전기 CLA 안내', url: 'https://kim-benz.github.io/CLA/' }, { name: '전기 GLC 안내', url: 'https://kim-benz.github.io/GLC_EV/' }, { name: '상담 문의', url: 'quote.html' }]
+  },
+  {
     date: '2026-12-29', cat: '국내',
     title: 'E-클래스·GLC 쿠페 24개월 무이자 — 2027년식 4개 모델, 12월 31일까지',
     points: [
