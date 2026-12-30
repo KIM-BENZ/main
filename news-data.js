@@ -15,7 +15,7 @@ window.BENZ_NEWS = [
       '800V 급속충전으로 10%에서 80%까지 22분이 걸려 벤츠가 밝힌 시간과 같았습니다. 벤츠 발표 기준으로 10분 충전에 최대 325km(WLTP)를 더 달릴 수 있습니다.'
     ],
     local: '국내에서는 2027년 상반기 중 판매가 시작될 것으로 보도됐고, 가격과 국내 인증 주행거리는 아직 정해지지 않았습니다. 지금은 전기 CLA와 전기 GLC를 포항전시장에서 상담하실 수 있습니다.',
-    img: 'images/news/20261230.jpg', imgFit: 'contain',
+    img: 'images/news/20261230-2.jpg', imgFit: 'contain',
     sources: [
       { name: 'electrive 2026.12.29', url: 'https://electrive.com/2026/12/29/electric-mercedes-c-class-review-510-kilometre-range-in-winter' },
       { name: '한국아이닷컴 2026.12.29', url: 'https://www.hankooki.com/news/articleView.html?idxno=351763' },
