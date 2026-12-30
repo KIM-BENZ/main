@@ -7,6 +7,23 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2026-12-31', cat: '신차',
+    title: '신형 GLA 하이브리드 유럽 주문 시작 — 5개 모델, 합산 156~211마력',
+    points: [
+      '벤츠가 11월 26일 유럽에서 신형 GLA 하이브리드 주문을 받기 시작했습니다. 7월에 공개된 3세대 GLA는 전기차가 먼저 나왔고, 이번에 1.5L 터보 엔진과 48V 전기모터를 함께 쓰는 하이브리드가 더해졌습니다.',
+      '모델은 GLA 180, GLA 200, GLA 220과 사륜구동인 GLA 200 4MATIC, GLA 220 4MATIC까지 5개입니다. 엔진과 모터를 합한 출력은 156~211마력, 연료 소비량은 유럽 인증(WLTP) 기준 100km당 5.5~6.4L입니다. 더 강한 모델 1개가 2027년 중반에 추가될 예정입니다.',
+      '벤츠 발표 기준으로 조건이 맞으면 최고 110km/h까지 전기로만 달릴 수 있고, 속도를 줄일 때 최대 25kW까지 에너지를 회수합니다. 배터리 용량은 최대 1.3kWh입니다.'
+    ],
+    local: '신형 GLA는 하이브리드와 전기차 모두 국내 출시 시기와 가격이 아직 정해지지 않았습니다. 지금은 현행 GLA 250 4MATIC AMG 라인을 포항전시장에서 상담하실 수 있습니다.',
+    img: 'images/news/20261231.jpg', imgFit: 'contain',
+    sources: [
+      { name: '벤츠 미디어 2026.11.26', url: 'https://media.mercedes-benz.com/article/450adc09-353c-4bb6-b108-1ee0ebbbdfcc' },
+      { name: '벤츠 미디어 2026.7.29', url: 'https://media.mercedes-benz.com/en/article/22b96b64-a441-4fad-a22a-bc41718aded7' },
+      { name: 'auto motor und sport 2026.11.27', url: 'https://www.auto-motor-und-sport.de/neuheiten/mercedes-gla-hybrid-bestellstart-hybrid-zum-elektro-preis/' }
+    ],
+    links: [{ name: '전기 GLA 미리보기', url: 'https://kim-benz.github.io/GLA_EV/' }, { name: '전 차종 보기', url: 'models.html' }, { name: '상담 문의', url: 'quote.html' }]
+  },
+  {
     date: '2026-12-30', cat: '신차',
     title: '전기 C-클래스, 겨울 시승에서 계산상 약 510km — 국내는 2027년 상반기 판매 전망',
     points: [
