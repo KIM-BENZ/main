@@ -1054,6 +1054,21 @@
     <a href="#test-drive" class="quick-btn qb-blue">🏎️ 시승신청</a>
     <a href="#service-care" class="quick-btn qb-green">🛠️ 서비스예약</a>
   </div>
+  <style>
+    /* 첫 화면에서는 떠 있는 버튼을 숨기고, 아래로 내리면 작게 표시 (본문 버튼 가림 방지) */
+    @media (max-width: 900px) {
+      .mobile-quick-menu { bottom: 1rem; gap: .45rem; transition: opacity .25s, transform .25s, visibility .25s; }
+      .mobile-quick-menu .quick-btn { padding: .55rem .8rem; font-size: .76rem; }
+      .mobile-quick-menu.is-top { opacity: 0; visibility: hidden; transform: translateY(12px); }
+    }
+  </style>
+  <script>
+  (function(){
+    var m=document.querySelector('.mobile-quick-menu');if(!m)return;
+    function upd(){var h=document.getElementById('p2Hero');m.classList.toggle('is-top',!h||h.getBoundingClientRect().bottom>innerHeight*.45)}
+    upd();addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);document.addEventListener('DOMContentLoaded',upd);
+  })();
+  </script>
 
   <!-- ===== 첫 화면 (프리미엄 다크 v2) ===== -->
   <style>
@@ -1335,7 +1350,7 @@
             <div class="bd"><span class="p2-k">12/5~12/31</span><h3>장기 전시차 +4%</h3><p>장기 재고 +2% · 재고 확인 후 안내</p><div class="go">조건 보기 →</div></div>
           </a>
           <a class="p2-c" href="promotion.html">
-            <div class="ph" style="background-image:url('https://kim-benz.github.io/S-CLASS/images/hero-sclass.png')"></div>
+            <div class="ph" style="background-image:url('images/sclass-card.jpg')"></div>
             <div class="bd"><span class="p2-k">신형 S클래스 재구매</span><h3>최대 9% · 주유 50만원</h3><p>재구매 2% + Trade-in 3% + 취득세 지원 4%</p><div class="go">조건 보기 →</div></div>
           </a>
         </div>
@@ -1529,7 +1544,7 @@
 
       <!-- 6번째: S-Class 런칭 카드 -->
       <a href="https://kim-benz.github.io/S-CLASS/" target="_blank" rel="noopener noreferrer" class="hub-card half">
-        <img src="https://kim-benz.github.io/S-CLASS/images/hero-sclass.png" alt="The new S-Class 런칭" class="hub-card-img" onerror="this.src='https://via.placeholder.com/600x400/0f172a/ffffff?text=The+new+S-Class'">
+        <img src="images/sclass-card.jpg" alt="The new S-Class 런칭" class="hub-card-img" onerror="this.src='https://via.placeholder.com/600x400/0f172a/ffffff?text=The+new+S-Class'">
         <div class="hub-card-body">
           <span class="hub-card-tag">NEW CAR LAUNCH</span>
           <h3 class="hub-card-title">The new S-Class 런칭</h3>
