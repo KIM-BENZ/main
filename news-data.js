@@ -7,6 +7,24 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2027-01-01', cat: '관리 팁',
+    title: '전기차 고속도로 통행료 할인, 오늘부터 20% — 하이패스 등록 방법까지',
+    points: [
+      '전기차·수소차의 고속도로 통행료 할인율이 1월 1일부터 30%에서 20%로 바뀌었습니다. 정상 요금이 1만 원인 구간이면 7,000원에서 8,000원이 됩니다. 민자고속도로에도 적용되고, 안내된 기간은 2027년 12월 31일까지입니다.',
+      '할인을 받으려면 하이패스 단말기에 전기차 할인코드를 등록하고 하이패스로 지나야 합니다. 외장형 단말기는 구입처나 고속도로 통행료 홈페이지에서, 룸미러형 같은 내장형은 고속도로 영업소를 방문해 등록합니다.',
+      '이미 할인코드를 등록한 차는 새로 등록하지 않아도 됩니다. 등록하기 전에 낸 통행료는 돌려받을 수 없고, 하이브리드와 플러그인 하이브리드는 할인 대상이 아닙니다.'
+    ],
+    local: '전기 CLA와 전기 GLC 같은 벤츠 전기차도 할인코드를 등록하면 할인을 받을 수 있습니다. 전기차 상담과 시승은 포항전시장에서 안내해 드립니다.',
+    img: 'images/news/20270101.jpg', imgFit: 'contain',
+    sources: [
+      { name: '경수고속도로 공지 2024.12.31', url: 'https://www.yseway.com/notc/notice/detail?bno=13566' },
+      { name: '에스콰이어 2026.12.28', url: 'https://www.esquirekorea.co.kr/article/1915610' },
+      { name: '겟차 2026.12.24', url: 'https://web.getcha.kr/blog/electric-vehicle-highway-discount-guide-2026' },
+      { name: '해치저널 2026.12.24', url: 'https://hcjournal.com/hybrid-ev-excise-tax-cut-2027/' }
+    ],
+    links: [{ name: '전기 CLA 안내', url: 'https://kim-benz.github.io/CLA/' }, { name: '전기 GLC 안내', url: 'https://kim-benz.github.io/GLC_EV/' }, { name: '상담 문의', url: 'quote.html' }]
+  },
+  {
     date: '2026-12-31', cat: '신차',
     title: '신형 GLA 하이브리드 유럽 주문 시작 — 5개 모델, 합산 156~211마력',
     points: [
