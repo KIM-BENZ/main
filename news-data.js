@@ -7,6 +7,26 @@
 */
 window.BENZ_NEWS = [
   {
+    date: '2027-01-02', cat: '신차',
+    title: '2027년에 기다려지는 벤츠 3대 — 오픈톱 G-클래스, 신형 C-클래스, 전기 C-클래스',
+    points: [
+      '지붕이 열리는 G-클래스 카브리올레가 돌아옵니다. 벤츠 회장이 2026년 4월 16일 주주총회에서 2027년에 다시 선보인다고 예고했고, 시험차는 오스트리아에서 달리고 있습니다. 이전 모델은 2013년에 단종됐으며, 엔진과 가격은 아직 공개되지 않았습니다.',
+      '부분변경된 신형 C-클래스는 2026년 8월 공개와 함께 독일에서 주문을 받기 시작했습니다. 별 모양 주간주행등과 조명 그릴, 새 MBUX와 AI 음성 비서가 더해졌고, 미국에서는 2027년 상반기에 판매될 예정입니다. 사양은 시장마다 다릅니다.',
+      '2026년 4월 서울에서 세계 최초로 공개된 전기 C-클래스는 국내에 2027년 상반기 출시될 예정으로 보도됐습니다. 주행거리는 유럽 기준(WLTP) 최대 762km, 급속충전은 10%에서 80%까지 22분입니다.'
+    ],
+    local: '세 차종 모두 국내 가격은 아직 정해지지 않았고, G-클래스 카브리올레와 신형 C-클래스는 국내 출시 시기도 미정입니다. 지금은 현행 C-클래스와 G-클래스, 전기 CLA와 전기 GLC를 포항전시장에서 상담하실 수 있습니다.',
+    img: 'images/news/20270102.jpg', imgFit: 'contain',
+    sources: [
+      { name: '벤츠 그룹 주주총회 연설 2026.4.16', url: 'https://group.mercedes-benz.com/documents/investors/annual-meeting/mercedes-benz-ir-am-2026-speech-ceo-ola-kaellenius.pdf' },
+      { name: '오토뷰 2025.12.3', url: 'https://www.autoview.co.kr/ko-kr/articles/98239' },
+      { name: 'BMWBLOG 2026.8.18', url: 'https://www.bmwblog.com/2026/08/18/2027-mercedes-c-class-revealed-bmw-3-series-rival/' },
+      { name: '오토가이드 2026.8.17', url: 'https://www.autoguide.com/auto/manufacturers/mercedes-benz/mercedes-benz-overhauls-2027-c-class-with-ai-tech-44636812' },
+      { name: '탑라이더 2026.4.21', url: 'https://www.top-rider.com/article/view/trd202604210001' },
+      { name: '서울파이낸스 2026.4.20', url: 'https://www.seoulfn.com/news/articleView.html?idxno=626964' }
+    ],
+    links: [{ name: '전 차종 보기', url: 'models.html' }, { name: '전기 CLA 안내', url: 'https://kim-benz.github.io/CLA/' }, { name: '상담 문의', url: 'quote.html' }]
+  },
+  {
     date: '2027-01-01', cat: '관리 팁',
     title: '전기차 고속도로 통행료 할인, 오늘부터 20% — 하이패스 등록 방법까지',
     points: [
