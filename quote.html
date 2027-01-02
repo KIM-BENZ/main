@@ -156,9 +156,6 @@
 </style>
 </head>
 <body>
-<!-- 1월 조건 준비 중 안내 (1월 프로모션 표 반영 시 삭제) -->
-<div role="status" style="background:#fff7ed;border-bottom:1px solid #fdba74;color:#7c2d12;padding:14px 72px 14px 18px;font-size:14px;line-height:1.6;word-break:keep-all"><b style="display:block;font-size:15.5px">1월 할인·금리는 준비 중입니다</b>아래 견적은 12월 31일에 끝난 지난달 조건으로 계산한 참고용입니다. <a href="tel:010-9379-0999" style="color:#9a3412;font-weight:800;text-decoration:underline;white-space:nowrap">1월 조건 문의 010-9379-0999</a></div>
-
 <header>
   <div class="brand">
     <a href="https://kim-benz.github.io/main/"><h1>MERCEDES-BENZ</h1></a>
@@ -172,9 +169,9 @@
 </header>
 
 <section class="hero">
-  <span class="badge">2026 DECEMBER · QUOTE SIMULATOR</span>
+  <span class="badge">2027 JANUARY · QUOTE SIMULATOR</span>
   <h2>벤츠 견적 시뮬레이션</h2>
-  <p>차종만 고르면 12월 프로모션 할인과 MBF 금리가 자동으로 들어갑니다.</p>
+  <p>차종만 고르면 1월 프로모션 할인과 MBF 금리가 자동으로 들어갑니다.</p>
 </section>
 
 <main class="wrap">
@@ -271,8 +268,8 @@
 <section class="notice"><div>
   <ul>
     <li>본 견적은 <b>참고용 시뮬레이션</b>이며, 실제 견적은 재고·옵션·등록지역·금융 심사 결과에 따라 달라질 수 있습니다.</li>
-    <li>할인율은 2026년 12월 프로모션 기준이며, <b>당월 출고 건에 한해</b> 적용됩니다. 할인 상세는 <a href="https://kim-benz.github.io/main/promotion.html">이달의 프로모션</a>에서 확인하세요.</li>
-    <li>할부 금리는 12월 MBF 차종별 금리(60개월·선수금 30% 기준)에 개월수·선수금에 따른 변동폭을 반영한 예상치이며, 실제 금리는 심사 결과에 따라 확정됩니다. 무이자 표시 차종은 선수금 조건 충족 시 무이자가 자동 적용됩니다.</li>
+    <li>할인율은 2027년 1월 프로모션 기준이며, <b>당월 출고 건에 한해</b> 적용됩니다. 할인 상세는 <a href="https://kim-benz.github.io/main/promotion.html">이달의 프로모션</a>에서 확인하세요.</li>
+    <li>할부 금리는 1월 MBF 차종별 금리(60개월·선수금 30% 기준)에 개월수·선수금에 따른 변동폭을 반영한 예상치이며, 실제 금리는 심사 결과에 따라 확정됩니다. 무이자 가능으로 표시된 차종은 필요한 선수금을 상담 시 안내해 드리며, 계산에는 일반 금리가 들어갑니다.</li>
     <li>취등록세·공채·등록대행료 등 등록비용은 계산에 포함되지 않았으며, 등록 지역에 따라 별도로 안내드립니다.</li>
   </ul>
 </div></section>
@@ -280,15 +277,15 @@
 
 <script>
 const MODELS = [
-  ["컴팩트", "A 220 Hatch", "MY26", 4870, 10, 10, 0, ""],
-  ["컴팩트", "A 220 Sedan", "MY26", 5050, 5, 5, 0, ""],
-  ["컴팩트", "AMG A 45 S 4MATIC+", "MY26", 8140, 7, 11, 0, ""],
-  ["컴팩트", "AMG A 35 4MATIC", "MY26", 6860, 0, 0, 0, ""],
-  ["컴팩트", "CLA 250 4MATIC AMG Line", "MY26", 6450, 7, 7, 0, ""],
+  ["컴팩트", "A 220 Hatch", "MY26", 4870, 0, 0, 0, "개별 확인"],
+  ["컴팩트", "A 220 Sedan", "MY26", 5050, 0, 0, 0, "개별 확인"],
+  ["컴팩트", "AMG A 45 S 4MATIC+", "MY26", 8140, 0, 0, 0, "개별 확인"],
+  ["컴팩트", "AMG A 35 4MATIC", "MY26", 6860, 0, 0, 0, "개별 확인"],
+  ["컴팩트", "CLA 250 4MATIC AMG Line", "MY26", 6450, 0, 0, 0, "개별 확인"],
   ["컴팩트", "AMG CLA 45 S 4MATIC+", "MY26", 9180, 5, 5, 0, ""],
-  ["컴팩트", "GLA 250 4MATIC AMG Line", "MY26", 7000, 9, 13, 0, ""],
-  ["컴팩트", "GLB 200 d", "MY26", 6430, 0, 0, 0, ""],
-  ["컴팩트", "GLB 250 4MATIC", "MY26", 7200, 13, 18, 0, ""],
+  ["컴팩트", "GLA 250 4MATIC AMG Line", "MY26", 7000, 0, 0, 0, "개별 확인"],
+  ["컴팩트", "GLB 200 d", "MY26", 6430, 0, 0, 0, "개별 확인"],
+  ["컴팩트", "GLB 250 4MATIC", "MY26", 7200, 0, 0, 0, "개별 확인"],
   ["컴팩트", "AMG GLB 35 4MATIC", "MY26", 7950, 9, 13, 0, ""],
   ["컴팩트", "GLA 250 4MATIC AMG Line", "MY27", 7080, 9, 13, 0, ""],
   ["컴팩트", "CLA 220 (가솔린)", "MY27", 5990, 0, 0, 0, ""],
@@ -307,8 +304,8 @@ const MODELS = [
   ["C · E-Class", "E 350 e 4MATIC EXCLUSIVE", "MY26", 10000, 14, 14, 0, ""],
   ["C · E-Class", "E 450 4MATIC AMG Line", "MY26", 11600, 11, 11, 0, ""],
   ["C · E-Class", "E 450 4MATIC EXCLUSIVE", "MY26", 12960, 11, 11, 0, ""],
-  ["C · E-Class", "AMG E 53 HYBRID 4MATIC+", "MY26", 14300, 10, 10, 0, ""],
-  ["C · E-Class", "AMG E 53 HYBRID 4MATIC+ (상위 사양)", "MY26", 14840, 10, 10, 0, ""],
+  ["C · E-Class", "AMG E 53 HYBRID 4MATIC+", "MY26", 14300, 15, 15, 0, ""],
+  ["C · E-Class", "AMG E 53 HYBRID 4MATIC+ (상위 사양)", "MY26", 14840, 15, 15, 0, ""],
   ["C · E-Class", "E 200 EXCLUSIVE", "MY27", 7750, 14, 18, 0, ""],
   ["C · E-Class", "E 200 AMG Line", "MY27", 8100, 14, 17, 0, ""],
   ["C · E-Class", "E 300 4MATIC EXCLUSIVE", "MY27", 9480, 10, 14, 0, ""],
@@ -330,25 +327,25 @@ const MODELS = [
   ["GLC", "GLC 300 4MATIC", "MY27", 7700, 11, 12, 0, ""],
   ["GLC", "GLC 300 4MATIC AVANTGARDE", "MY27", 8250, 11, 12, 0, ""],
   ["GLC", "GLC 300 4MATIC AMG Line", "MY27", 9550, 11, 12, 0, ""],
-  ["GLC", "GLC 300 4MATIC Coupé", "MY27", 8000, 11, 12, 0, ""],
+  ["GLC", "GLC 300 4MATIC Coupé", "MY27", 8000, 0, 0, 0, "개별 확인"],
   ["GLC", "GLC 300 4MATIC Coupé AVANTGARDE", "MY27", 8660, 11, 12, 0, ""],
   ["GLC", "GLC 300 4MATIC Coupé AMG Line", "MY27", 9790, 11, 12, 0, ""],
   ["GLC", "GLC 300 4MATIC Coupé AMG Line 초기 생산분", "MY27", 9690, 11, 12, 0, ""],
-  ["GLE · GLS · G-Class", "GLE 350 4MATIC", "MY26", 11800, 10, 10, 0, ""],
+  ["GLE · GLS · G-Class", "GLE 350 4MATIC", "MY26", 11800, 14, 14, 0, ""],
   ["GLE · GLS · G-Class", "GLE 300 d 4MATIC", "MY26", 11920, 8, 8, 0, ""],
   ["GLE · GLS · G-Class", "GLE 450 4MATIC", "MY26", 12900, 12, 17, 0, ""],
   ["GLE · GLS · G-Class", "GLE 450 4MATIC AMG Line", "MY26", 13900, 12, 17, 0, ""],
-  ["GLE · GLS · G-Class", "GLE 450 d 4MATIC Coupé", "MY26", 13400, 12, 12, 0, ""],
+  ["GLE · GLS · G-Class", "GLE 450 d 4MATIC Coupé", "MY26", 13400, 19, 19, 0, ""],
   ["GLE · GLS · G-Class", "GLE 450 4MATIC Coupé", "MY26", 14250, 15, 19, 0, ""],
   ["GLE · GLS · G-Class", "GLE 450 4MATIC AMG Line Coupé", "MY26", 14250, 15, 19, 0, ""],
-  ["GLE · GLS · G-Class", "Mercedes-AMG GLE 53 4MATIC+", "MY26", 16600, 8, 8, 0, ""],
-  ["GLE · GLS · G-Class", "Mercedes-AMG GLE 53 4MATIC+ Coupé", "MY26", 17000, 5, 5, 0, ""],
-  ["GLE · GLS · G-Class", "GLS 450 4MATIC AMG Line", "MY26", 15400, 8, 8, 0, ""],
+  ["GLE · GLS · G-Class", "Mercedes-AMG GLE 53 4MATIC+", "MY26", 16600, 14, 14, 0, ""],
+  ["GLE · GLS · G-Class", "Mercedes-AMG GLE 53 4MATIC+ Coupé", "MY26", 17000, 14, 14, 0, ""],
+  ["GLE · GLS · G-Class", "GLS 450 4MATIC AMG Line", "MY26", 15400, 12, 12, 0, ""],
   ["GLE · GLS · G-Class", "GLS 450 d 4MATIC AMG Line", "MY26", 15400, 2, 2, 0, ""],
-  ["GLE · GLS · G-Class", "GLS 580 4MATIC AMG Line", "MY26", 19340, 9, 9, 0, ""],
-  ["GLE · GLS · G-Class", "Mercedes-AMG GLS 63 4MATIC+", "MY26", 21000, 1, 1, 0, ""],
-  ["GLE · GLS · G-Class", "Maybach GLS 600", "MY26", 29500, 5, 5, 0, ""],
-  ["GLE · GLS · G-Class", "Maybach GLS 600 MANUFAKTUR", "MY26", 33700, 5, 5, 0, ""],
+  ["GLE · GLS · G-Class", "GLS 580 4MATIC AMG Line", "MY26", 19340, 13, 13, 0, ""],
+  ["GLE · GLS · G-Class", "Mercedes-AMG GLS 63 4MATIC+", "MY26", 21000, 5, 5, 0, ""],
+  ["GLE · GLS · G-Class", "Maybach GLS 600", "MY26", 29500, 9, 9, 0, ""],
+  ["GLE · GLS · G-Class", "Maybach GLS 600 MANUFAKTUR", "MY26", 33700, 9, 9, 0, ""],
   ["GLE · GLS · G-Class", "GLE 450 4MATIC AMG Line", "MY27", 13670, 5, 5, 0, ""],
   ["GLE · GLS · G-Class", "GLE 450 4MATIC Coupé", "MY27", 14080, 0, 0, 0, "할인 개별 확인"],
   ["GLE · GLS · G-Class", "GLS 450 4MATIC", "MY27", 15510, 0, 0, 0, ""],
@@ -364,12 +361,12 @@ const MODELS = [
   ["GLE · GLS · G-Class", "G 450 d MANUFAKTUR", "MY27", 22820, 0, 0, 0, ""],
   ["GLE · GLS · G-Class", "AMG G 63", "MY27", 27500, 0, 0, 0, ""],
   ["GLE · GLS · G-Class", "AMG G 63 MANUFAKTUR", "MY27", 30100, 0, 0, 0, ""],
-  ["S-Class · Maybach", "S 350 d 4MATIC", "MY26", 15500, 10, 10, 0, ""],
+  ["S-Class · Maybach", "S 350 d 4MATIC", "MY26", 15500, 0, 0, 0, "개별 확인"],
   ["S-Class · Maybach", "S 450 4MATIC Sedan (SWB)", "MY26", 16200, 7, 11, 0, ""],
   ["S-Class · Maybach", "S 450 4MATIC Long", "MY26", 19500, 10, 10, 0, ""],
   ["S-Class · Maybach", "S 500 4MATIC Long", "MY26", 21700, 10, 10, 0, ""],
   ["S-Class · Maybach", "S 580 4MATIC Long", "MY26", 26000, 10, 10, 0, ""],
-  ["S-Class · Maybach", "AMG S 63 E Performance", "MY26", 29900, 10, 10, 0, ""],
+  ["S-Class · Maybach", "AMG S 63 E Performance", "MY26", 29900, 0, 0, 0, "개별 확인"],
   ["S-Class · Maybach", "Maybach S 580 4MATIC EW", "MY26", 31700, 9, 9, 0, ""],
   ["S-Class · Maybach", "Maybach S 680 4MATIC EW", "MY26", 40300, 9, 9, 0, ""],
   ["S-Class · Maybach", "S 350 d 4MATIC", "MY27", 15400, 0, 0, 0, ""],
@@ -389,16 +386,16 @@ const MODELS = [
   ["쿠페 · 카브리올레 · AMG GT", "CLE 450 4MATIC Cabriolet AMG Line", "MY26", 10400, 6, 6, 0, ""],
   ["쿠페 · 카브리올레 · AMG GT", "Mercedes-AMG CLE 53 4M+ Coupé", "MY26", 10910, 3, 3, 0, ""],
   ["쿠페 · 카브리올레 · AMG GT", "Mercedes-AMG CLE 53 4M+ Cabriolet", "MY26", 11500, 3, 3, 0, ""],
-  ["쿠페 · 카브리올레 · AMG GT", "Mercedes-AMG SL 43", "MY26", 16000, 9, 9, 0, ""],
+  ["쿠페 · 카브리올레 · AMG GT", "Mercedes-AMG SL 43", "MY26", 16000, 0, 0, 0, "개별 확인"],
   ["쿠페 · 카브리올레 · AMG GT", "Mercedes-AMG SL 63 4MATIC+", "MY26", 25000, 9, 9, 0, ""],
   ["쿠페 · 카브리올레 · AMG GT", "Mercedes-AMG GT 43 Coupé (C192 · 2-Door)", "MY26", 14950, 9, 9, 0, ""],
   ["쿠페 · 카브리올레 · AMG GT", "Mercedes-AMG GT 43 4MATIC+ (X290 · 4-Door)", "MY26", 16400, 9, 9, 0, ""],
-  ["쿠페 · 카브리올레 · AMG GT", "Mercedes-AMG GT 55 4MATIC+ Coupé", "MY26", 21000, 3, 3, 0, ""],
-  ["쿠페 · 카브리올레 · AMG GT", "Mercedes-AMG GT 63 S E Performance", "MY26", 28000, 4, 4, 0, ""],
+  ["쿠페 · 카브리올레 · AMG GT", "Mercedes-AMG GT 55 4MATIC+ Coupé", "MY26", 21000, 0, 0, 0, "개별 확인"],
+  ["쿠페 · 카브리올레 · AMG GT", "Mercedes-AMG GT 63 S E Performance", "MY26", 28000, 0, 0, 0, "개별 확인"],
   ["쿠페 · 카브리올레 · AMG GT", "Maybach SL 680", "MY26", 34400, 2, 2, 0, ""],
-  ["쿠페 · 카브리올레 · AMG GT", "CLE 200 Coupé", "MY27", 7760, 2, 2, 0, ""],
+  ["쿠페 · 카브리올레 · AMG GT", "CLE 200 Coupé", "MY27", 7760, 6, 6, 0, ""],
   ["쿠페 · 카브리올레 · AMG GT", "CLE 450 4MATIC Coupé", "MY27", 10080, 2, 2, 0, ""],
-  ["쿠페 · 카브리올레 · AMG GT", "CLE 200 Cabriolet", "MY27", 8410, 2, 2, 0, ""],
+  ["쿠페 · 카브리올레 · AMG GT", "CLE 200 Cabriolet", "MY27", 8410, 6, 6, 0, ""],
   ["쿠페 · 카브리올레 · AMG GT", "CLE 450 4MATIC Cabriolet", "MY27", 10520, 2, 2, 0, ""],
   ["쿠페 · 카브리올레 · AMG GT", "Mercedes-AMG CLE 53 4M+ Cabriolet", "MY27", 11660, 2, 2, 0, ""],
   ["쿠페 · 카브리올레 · AMG GT", "Mercedes-AMG CLE 53 4MATIC+ Coupé", "MY27", 11060, 2, 2, 0, ""],
@@ -430,44 +427,38 @@ const MODELS = [
   ["전기차", "G 580 with EQ Tech MANUFAKTUR EW", "MY27", 23850, 0, 0, 0, ""],
 ];
 
-const PROMO_MONTH = '12월';
-/* ▼ 12월 MBF 모델별 일반 할부 금리 (60개월 · 선수금 30% 기준, MB Partner Communication Package 12월호) — 매달 갱신
+const PROMO_MONTH = '1월';
+/* ▼ 1월 MBF 모델별 일반 할부 금리 (60개월 · 선수금 30% 기준) — 매달 갱신
    [이름 패턴, 연식(없으면 전체), 금리, 무이자 안내]  ※ 위에서부터 먼저 맞는 줄 적용 */
 const RATE_RULES = [
-  [/electric/, '', 5.99],   // MY27 CLA·GLB·GLC electric
-  [/^C 200/, '', 6.60],     // 12월 무이자 종료 (MBF +5%)
+  [/electric/, '', 6.97],
+  [/^C 200/, '', 6.97],
   [/^E 200 AVANTGARDE/, '', 7.43],
-  [/^E 200 EXCLUSIVE/, 'MY26', 5.87, '24'],
-  [/^E 200 AMG Line/, 'MY26', 5.88, '24'],
-  [/^E 200 EXCLUSIVE/, 'MY27', 5.80, '24'],
-  [/^E 200 AMG Line/, 'MY27', 5.82, '24'],
-  [/^E 300/, 'MY26', 5.33, '24'],
-  [/^E 300/, 'MY27', 5.23, '24'],
-  [/^AMG E 53/, '', 3.27, '24/36/48'],
-  [/^S 450 4MATIC Sedan \(SWB\)/, 'MY26', 5.40, '24'],
-  [/^AMG S 63/, '', 3.27, '24/36/48'],
-  [/^(S |Mercedes-Maybach S)/, 'MY27', 6.75],
-  [/^GLC 300 4MATIC( Coupé)? AVANTGARDE/, 'MY26', 5.39, '24'],
-  [/^GLC 300 4M(ATIC)?( Coupé)? AMG Line/, 'MY26', 5.28, '24'],
-  [/^GLC 300 4MATIC Coupé/, 'MY27', 5.65, '24'],
-  [/^GLC 300/, 'MY27', 6.60],
-  [/^GLE 350/, 'MY26', 4.52, '24'],
-  [/^GLE 450 d/, 'MY26', 4.52, '24'],
-  [/^GLE 450 4MATIC (AMG Line )?Coupé/, 'MY26', 4.28, '24'],
-  [/^GLE 450/, 'MY26', 6.60],   // GLE 450 SUV: 12월 무이자 종료 (MBF +5%)
-  [/^Mercedes-AMG GLE 53/, '', 3.33, '24/36/48'],
+  [/^E 200/, '', 5.99],
+  [/^E 300/, '', 5.44, '24'],
+  [/^S 450 4MATIC Sedan \(SWB\)/, 'MY26', 5.50, '24'],
+  [/^AMG S 63/, 'MY26', 3.86, '24/36/48'],
+  [/^(S |Mercedes-Maybach S)/, 'MY27', 6.97],
+  [/^GLC 300/, 'MY26', 5.46, '24'],
+  [/^GLC 300 4MATIC Coupé/, 'MY27', 5.86],
+  [/^GLC 300/, 'MY27', 6.97],
+  [/^GLE 350/, 'MY26', 4.99, '24'],
+  [/^GLE 450 d/, 'MY26', 4.88, '24'],
+  [/^GLE 450 4MATIC (AMG Line )?Coupé/, 'MY26', 4.88, '24'],
+  [/^GLE 450/, 'MY26', 6.97],
+  [/^GLE 450 4MATIC AMG Line$/, 'MY27', 5.62],
+  [/^Mercedes-AMG GLE 53/, 'MY26', 3.71, '24/36/48'],
   [/^GLS 450 d/, '', 7.43],
-  [/^GLS (450|580)/, 'MY26', 4.52, '24'],
-  [/^Maybach GLS 600/, '', 4.52, '24'],
-  [/^Mercedes-AMG GLS 63/, '', 3.54, '24/36/48'],
-  [/^AMG G 63/, '', 3.57, '24/36/48'],
-  [/^GLA 250/, '', 6.60],
-  [/^GLB 250 4MATIC/, '', 6.60],   // 12월 무이자 종료 (MBF +5%)
-  [/^AMG GLB 35/, '', 3.16, '24/36/48'],
-  [/^AMG A 45/, '', 6.60],
-  [/^EQ[ES] (350|450|500|580)/, '', 6.60],   // 12월 무이자 종료 (MBF +1%)
-  [/^V 300 d/, '', 5.24, '24'],
-  [/^(A |CLA|AMG A 35|AMG CLA|GLB 200|CLE|Mercedes-AMG (CLE|SL|GT)|Maybach SL|EQA|EQB|G 580|Maybach EQS)/, '', 7.63],
+  [/^GLS (450|580)/, 'MY26', 5.04, '24'],
+  [/^Maybach GLS 600/, 'MY26', 5.10, '24'],
+  [/^Mercedes-AMG GLS 63/, 'MY26', 4.02, '24/36/48'],
+  [/^AMG G 63/, '', 4.16, '24/36'],
+  [/^GLA 250/, '', 6.97],
+  [/^GLB 250 4MATIC/, '', 6.97],
+  [/^AMG GLB 35/, 'MY26', 3.75, '24/36/48'],
+  [/^EQ[ES] (350|450|500|580)/, 'MY26', 6.97],
+  [/^V 300 d/, '', 5.39],
+  [/^(A |CLA|AMG A|AMG CLA|GLB 200|CLE|Mercedes-AMG (CLE|SL|GT)|Maybach SL|EQA|EQB|G 580|Maybach EQS)/, '', 7.63],
 ];
 const RATE_DEFAULT = 7.43;   // 표에 별도 표기 없는 내연기관 모델 (E 220 d·E 450·S클래스·GLC 220 d·AMG GLC 43·G 450 d 등)
 const RETENTION_CUT = 0.40;  // 리텐션(벤츠 재구매) 금리 인하폭
@@ -481,24 +472,10 @@ let retention = false;
 
 let dpManual = 0;   // 선수금 금액 직접 입력값 (0이면 % 슬라이더 사용)
 
-/* ▼ 차종별 무이자 조건 — 매달 갱신  zero: {개월수: 최소 선수금%},  apr36: 36개월·선수금 30% 특별금리(있을 때) */
-const ZERO_RATE = [
-  { re: /^E 200 (EXCLUSIVE|AMG Line)/,        zero: {24:74} },   // AVANTGARDE 제외 (프로모션 페이지 기준)
-  { re: /^GLC 300 4MATIC Coupé/,   my:'MY27', zero: {24:64} },
-  { re: /^GLE 450 d 4MATIC Coupé/, my:'MY26', zero: {24:41} },
-  { re: /^GLE 350/,                my:'MY26', zero: {24:42} },
-  { re: /^GLS 580/,                my:'MY26', zero: {24:43} },
-  { re: /^GLS 450 4MATIC/,         my:'MY26', zero: {24:43} },
-  { re: /^Maybach GLS 600/,        my:'MY26', zero: {24:45} },
-  { re: /^AMG E 53/,               my:'MY26', zero: {24:42, 36:56}, apr36: 3.13 },
-  { re: /^AMG S 63/,               my:'MY26', zero: {24:42, 36:56}, apr36: 3.13 },
-  { re: /^Mercedes-AMG GLE 53 4MATIC\+ Coupé/, my:'MY26', zero: {24:45, 36:59}, apr36: 3.39 },
-  { re: /^Mercedes-AMG GLE 53 4MATIC\+$/,      my:'MY26', zero: {24:44, 36:57}, apr36: 3.23 },
-  { re: /^Mercedes-AMG GLS 63/,    my:'MY26', zero: {24:48, 36:60}, apr36: 3.58 },
-];
-/* 별도 기준이 없는 '24개월 무이자' 차종(C 200·GLC 300·GLB 250 등)은 MBF 특별 금리표 기준 24개월 선수금 65% 이상 무이자 */
-const zeroRule = m => ZERO_RATE.find(z => z.re.test(m[1]) && (!z.my || z.my === m[2]))
-  || (rateInfo(m).zero === '24' ? { zero: {24:65} } : null);
+/* ▼ 차종별 무이자 조건 — 1월 선수금 기준표를 받으면 채우기. 비어 있으면 '무이자 가능 · 선수금 조건 상담'으로만 안내
+   예) { re: /^GLE 350/, my:'MY26', zero: {24:42} }   zero: {개월수: 최소 선수금%} */
+const ZERO_RATE = [];
+const zeroRule = m => ZERO_RATE.find(z => z.re.test(m[1]) && (!z.my || z.my === m[2])) || null;
 const zeroText = z => Object.entries(z.zero).map(([mo,dp]) => `${mo}개월 ${dp}%↑`).join(' · ');
 /* 무이자 최소 선수금 금액 — 견적서처럼 만원 단위로 적은 금액(예: 74% = 4,975만원)도 조건 충족으로 인정 */
 const zeroNeedAmt = (final, need) => Math.floor(final * need / 100 / 10000) * 10000;
