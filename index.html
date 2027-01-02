@@ -1238,8 +1238,8 @@
     <div class="p2-in">
       <div class="p2-season" id="p2Season">
         <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 0 2.4 7.6L20 10l-7.6 2.4L10 20l-2.4-7.6L0 10l7.6-2.4Z" fill="#fff"/></svg>
-        <em id="p2SeasonT">Happy New Year 2027</em><i></i>
-        <span class="sub" id="p2SeasonS">새해 복 많이 받으세요. 올해도 처음부터 끝까지 함께하겠습니다</span>
+        <em id="p2SeasonT">새해 복 많이 받으세요</em><i></i>
+        <span class="sub" id="p2SeasonS">2027년에도 처음부터 끝까지 함께하겠습니다</span>
         <a href="#test-drive">1월 상담 신청</a>
       </div>
 
@@ -1385,7 +1385,7 @@
     var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,top=document.getElementById('p2Top');if(!top)return;
     /* 계절 인사 (한국 시간) */
     (function(){var k=new Date(Date.now()+9*3600e3),M=k.getUTCMonth()+1,D=k.getUTCDate(),Y=k.getUTCFullYear(),b=document.getElementById('p2Season');
-      if(M===12)return;if(M===1&&D<=15){document.getElementById('p2SeasonT').textContent='Happy New Year '+Y;document.getElementById('p2SeasonS').textContent='새해 복 많이 받으세요. 올해도 처음부터 끝까지 함께하겠습니다';return}
+      if(M===12)return;if(M===1&&D<=15){document.getElementById('p2SeasonT').textContent='새해 복 많이 받으세요';document.getElementById('p2SeasonS').textContent='2027년에도 처음부터 끝까지 함께하겠습니다';return}
       b.style.display='none';top.dataset.nosnow='1'})();
     /* 별 + 아주 옅은 눈 */
     (function(){var c=document.getElementById('p2Sky'),x=c.getContext('2d'),W,H,st=[],sn=[],run=false,raf=0,snowy=!top.dataset.nosnow;
@@ -1861,6 +1861,11 @@
     .nv-pop-foot button{flex:1;background:none;border:0;padding:13px;font-size:13px;
       color:#666;cursor:pointer;font-family:inherit}
     @media (max-height:700px){.nv-pop img{aspect-ratio:16/9}.nv-pop p{margin-bottom:8px}.nv-pop ul{margin-bottom:10px;padding:10px 12px}}
+    /* 새해 인사 장 (2027-01-15까지 자동 노출) */
+    .nv-ny{flex:1 1 auto;min-height:190px;border-radius:12px 12px 0 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
+      background:radial-gradient(120% 85% at 50% 108%,#f3c98b 0,#b8763f 22%,#4a2f2a 48%,#15171c 78%);text-align:center}
+    .nv-ny b{font-size:62px;font-weight:200;letter-spacing:5px;line-height:1;color:#fff;padding-left:5px}
+    .nv-ny small{font-size:12px;letter-spacing:4px;color:#f6dcb8;padding-left:4px}
     .nv-pop-foot button+button{border-left:1px solid #eee;color:#111;font-weight:700}
     .nv-pop{background:#1a1c20;color:#fff}
     .nv-pop-body{color:#fff}
@@ -1954,6 +1959,17 @@
       <button type="button" class="nv-arrow prev" id="nvPrev" aria-label="이전">‹</button>
       <button type="button" class="nv-arrow next" id="nvNext" aria-label="다음">›</button>
       <div class="nv-track" id="nvTrack">
+      <!-- 슬라이드: 새해 인사 (2027-01-15까지) -->
+      <div class="nv-slide" data-key="newyear" data-end="2027-01-16T00:00:00+09:00">
+      <div class="nv-ny" aria-hidden="true"><small>HAPPY NEW YEAR</small><b>2027</b></div>
+      <div class="nv-pop-body">
+        <span class="nv-pop-tag">새해 인사</span>
+        <h3>새해 복 많이 받으세요</h3>
+        <p>2027년에도 언제나 친절왕 김석현이<br>처음부터 끝까지 함께하겠습니다.</p>
+        <a class="nv-pop-cta" href="tel:01093790999">📞 전화 상담</a>
+        <a class="nv-pop-call" href="http://pf.kakao.com/_hTPGX/chat" target="_blank" rel="noopener">💬 카톡 상담</a>
+      </div>
+      </div>
       <!-- 슬라이드: E 200 타이어 무상수리 안내 (벤츠코리아 고객통지문, 2027-01-04부터 시행) -->
       <div class="nv-slide">
       <a href="https://blog.naver.com/asuka2121/224509720434" target="_blank" rel="noopener"><img src="images/notice/e200-tire-dot.jpg" alt="타이어 생산년도(DOT) 확인 방법" style="background:#fff"></a>
@@ -2003,7 +2019,7 @@
   (function(){
     var pop = document.getElementById('nvPop');
     var END = new Date('2027-02-01T00:00:00+09:00');   // 이 시각 이후 팝업 전체 자동 미노출
-    var KEY = 'nvPopHide_202612';
+    var KEY = 'nvPopHide_202701';
     var now = new Date();
     if (now >= END) return;
     // 슬라이드별 종료일(data-end)이 지난 장은 빼기
@@ -2023,11 +2039,11 @@
     var hidden = null;
     try { hidden = localStorage.getItem(KEY); } catch(e) {}
     var skipAuto = (hidden === today);
-    try { if (sessionStorage.getItem('nvPopClosed_202612')) skipAuto = true; } catch(e) {}
+    try { if (sessionStorage.getItem('nvPopClosed_202701')) skipAuto = true; } catch(e) {}
   
     if (!skipAuto) setTimeout(function(){ pop.classList.add('show'); }, 600);
   
-    function close(){ pop.classList.remove('show'); try { sessionStorage.setItem('nvPopClosed_202612','1'); } catch(e) {} }
+    function close(){ pop.classList.remove('show'); try { sessionStorage.setItem('nvPopClosed_202701','1'); } catch(e) {} }
     document.getElementById('nvPopClose').onclick = close;
     var ctaEl = document.getElementById('nvPopCta'); if (ctaEl) ctaEl.onclick = close;
     document.getElementById('nvPopToday').onclick = function(){
